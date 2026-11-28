@@ -1,56 +1,56 @@
 {
   "schema": 1,
-  "job_id": "2026-11-28-songpa-seongbuk-01",
+  "job_id": "2026-11-29-raedaepal-jeonse-01",
   "status": "ready",
   "mode": "draft",
-  "requested_at": "2026-11-28T07:00:00+09:00",
+  "requested_at": "2026-11-29T07:00:00+09:00",
   "post": {
-    "report_no": 141,
-    "slug": "2026-11-28-songpa-seongbuk",
-    "title": "송파 아파트값 0.50% 내릴 때, 성북은 올랐다",
+    "report_no": 142,
+    "slug": "2026-11-29-raedaepal-jeonse",
+    "title": "래미안대치팰리스 전세, 1년 새 4억 올랐다",
     "title_alts": [
-      "송파 아파트값 3주째 하락, 지금 사도 될까?",
-      "송파 아파트값·성북 아파트값 이번 주 흐름과 12월 일정 정리"
+      "래미안대치팰리스 전세 22억, 강남 집값 내리는데 왜?",
+      "래미안대치팰리스 전세·도곡렉슬·잠실 엘스 시세 비교 정리"
     ],
-    "body_url": "https://mkrealestate4s.github.io/mynews/publish/2026-11-28-songpa-seongbuk.txt",
+    "body_url": "https://mkrealestate4s.github.io/mynews/publish/2026-11-29-raedaepal-jeonse.txt",
     "body_encoding": "utf-8",
     "image_theme": "white",
     "images": [
       {
         "n": 1,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/spsb-01-cover.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/rdp-01-cover.png"
       },
       {
         "n": 2,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/spsb-02-dates.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/rdp-02-raedaepal.png"
       },
       {
         "n": 3,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/spsb-03-songpa.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/rdp-03-dogok.png"
       },
       {
         "n": 4,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/spsb-04-seongbuk.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/rdp-04-els.png"
       },
       {
         "n": 5,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/spsb-05-jeonse.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/rdp-05-ratio.png"
       },
       {
         "n": 6,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/spsb-06-check.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/rdp-06-check.png"
       }
     ],
     "tags": [
-      "송파 아파트값",
-      "성북 아파트값",
-      "송파구아파트",
-      "성북구아파트",
-      "잠실아파트",
-      "정릉동",
-      "서울아파트값",
-      "부동산원주간동향",
-      "노원전세",
+      "래미안대치팰리스 전세",
+      "래대팰",
+      "대치동전세",
+      "도곡렉슬",
+      "잠실엘스",
+      "강남전세",
+      "전세가율",
+      "은마이주",
+      "강남아파트",
       "서울전세"
     ]
   }

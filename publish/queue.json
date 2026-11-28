@@ -1,14 +1,28 @@
 {
   "schema": 1,
-  "updated_at": "2026-11-28T07:00:00+09:00",
+  "updated_at": "2026-11-29T07:00:00+09:00",
   "note": "발행 후보 목록(최신이 위). 프로그램은 status가 designated·pending 인 항목 중 로컬 posted.log에 없는 것만 처리하고, 처리 후 slug를 posted.log에 기록한다. title.txt는 designated 항목의 제목 3줄 사본이다. status 어휘: designated=오늘 발행할 글, pending=아직 발행하지 않은 밀린 글, posted=발행 완료(재발행 금지), dropped=발행하지 않기로 결정한 글(dropped_reason 참고). 당일 manifest(job_id)로 발행한 글은 fetch_queue가 slug로 조회해 걸러내지 못하므로, 다음 날 designated를 내릴 때 pending이 아니라 posted로 내린다.",
   "items": [
+    {
+      "slug": "2026-11-29-raedaepal-jeonse",
+      "report_no": 142,
+      "date": "2026-11-29",
+      "keyword": "래미안대치팰리스 전세 84㎡ 18.5억→22.5억(+4억, 21.6%) · 도곡렉슬 전세 17.5억(4년 만 최고, 매매 −3.5억) · 잠실 엘스 매매 37억→31억(−6억) · 강남구 전세가율 39.22%(17개월 만 최고)",
+      "status": "designated",
+      "titles": [
+        "래미안대치팰리스 전세, 1년 새 4억 올랐다",
+        "래미안대치팰리스 전세 22억, 강남 집값 내리는데 왜?",
+        "래미안대치팰리스 전세·도곡렉슬·잠실 엘스 시세 비교 정리"
+      ],
+      "job_id": "2026-11-29-raedaepal-jeonse-01",
+      "body_url": "https://mkrealestate4s.github.io/mynews/publish/2026-11-29-raedaepal-jeonse.txt"
+    },
     {
       "slug": "2026-11-28-songpa-seongbuk",
       "report_no": 141,
       "date": "2026-11-28",
       "keyword": "송파 아파트값 −0.50%(서울 최대 하락, 3주째 확대 0.35→0.42→0.50) vs 성북 +0.33%(서울 1위) · 서울 +0.01% 94주째 · 하락 구 9곳 · 전세 노원 +0.40 성북 +0.27 (부동산원 11/23 기준)",
-      "status": "designated",
+      "status": "posted",
       "titles": [
         "송파 아파트값 0.50% 내릴 때, 성북은 올랐다",
         "송파 아파트값 3주째 하락, 지금 사도 될까?",
