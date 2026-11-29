@@ -54,3 +54,4 @@
 - `gen_example_140.py` · `site_example_140.py` · `make_cards_example_h671127.py` : 2026-11-27 #140 (금 주의형 대신 재건축 해설형, 하안주공6·7단지 IPARK현산: 공사비 4열 세로 컬럼(대시보드) + 규모 statrow + 지금/계획 가구 가로막대 + 총회 찬성 가로막대 + 남은 단계 statrow). 본문 2,843자. 생성기는 #131 블록을 #139 에 얹었다.
 - `gen_example_141.py` · `site_example_141.py` · `make_cards_example_spsb1128.py` : 2026-11-28 #141 (토 구 단위 일정형, 송파 −0.50% vs 성북 +0.33%: 전세 3열 세로 컬럼(대시보드, imgslot 5번) + 12월 날짜 statrow + 송파 3주 가로막대 + 성북 statrow + 체크). 본문 2,827자.
 - `gen_example_142.py` · `site_example_142.py` · `make_cards_example_rdp1129.py` : 2026-11-29 #142 (일 전월세 비교형, 래미안대치팰리스 전세 18.5→22.5억 vs 잠실 엘스 매매 37→31억: 84㎡ 전세 3열 세로 컬럼(대시보드) + 래대팰 가로막대 + 도곡렉슬 statrow + 엘스 가로막대 + 전세가율 statrow + 그림 없는 날짜 섹션). 본문 2,950자.
+- `gen_example_143.py` · `site_example_143.py` · `make_cards_example_dw11130.py` : 2026-11-30 #143 (월 일정형 묶음, 12월 첫째 주 청약 · 왕숙 한신더휴 센텀 특공 당일: 전주/이번 주/단지 4열 세로 컬럼(대시보드) + 날짜 달력 statrow 5줄 + 타입별 가로막대 + 단지 물량 가로막대 + 서초 아트팰리스 statrow). 본문 2,890자.
