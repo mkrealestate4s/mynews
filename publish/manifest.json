@@ -1,57 +1,57 @@
 {
   "schema": 1,
-  "job_id": "2026-11-30-dec-week1-wangsuk-01",
+  "job_id": "2026-12-01-ansan-jugong4-hoban-01",
   "status": "ready",
   "mode": "draft",
-  "requested_at": "2026-11-30T07:00:00+09:00",
+  "requested_at": "2026-12-01T07:00:00+09:00",
   "post": {
-    "report_no": 143,
-    "slug": "2026-11-30-dec-week1-wangsuk",
-    "title": "12월 첫째 주 청약 일정, 왕숙 379가구 오늘 특공",
+    "report_no": 144,
+    "slug": "2026-12-01-ansan-jugong4-hoban",
+    "title": "안산 주공4단지 재건축, 시공사 호반건설 3,712억",
     "title_alts": [
-      "왕숙 한신더휴 센텀, 6억대 3기 신도시 넣어도 될까?",
-      "12월 첫째 주 청약 일정·분양가·접수처 총정리"
+      "안산 주공4단지, 호반건설로 정해졌는데 착공은 언제?",
+      "안산 주공4단지 재건축 공사비·가구수·남은 단계 총정리"
     ],
-    "body_url": "https://mkrealestate4s.github.io/mynews/publish/2026-11-30-dec-week1-wangsuk.txt",
+    "body_url": "https://mkrealestate4s.github.io/mynews/publish/2026-12-01-ansan-jugong4-hoban.txt",
     "body_encoding": "utf-8",
     "image_theme": "white",
     "images": [
       {
         "n": 1,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/dw1-01-cover.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/as4-01-cover.png"
       },
       {
         "n": 2,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/dw1-02-cal.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/as4-02-size.png"
       },
       {
         "n": 3,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/dw1-03-wangsuk.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/as4-03-perhome.png"
       },
       {
         "n": 4,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/dw1-04-size.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/as4-04-two.png"
       },
       {
         "n": 5,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/dw1-05-seocho.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/as4-05-next.png"
       },
       {
         "n": 6,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/dw1-06-check.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/as4-06-check.png"
       }
     ],
     "tags": [
-      "12월 첫째 주 청약",
-      "왕숙 한신더휴 센텀",
-      "남양주왕숙",
-      "3기신도시청약",
-      "공공분양",
-      "이번주청약일정",
-      "더샵천안라크원",
-      "서초롯데캐슬아트팰리스",
-      "분양캘린더",
-      "청약일정"
+      "안산 주공4단지",
+      "안산주공4단지재건축",
+      "안산재건축",
+      "성포동재건축",
+      "호반건설",
+      "호반써밋",
+      "안산상록구",
+      "재건축시공사",
+      "안산아파트",
+      "경기재건축"
     ]
   }
 }

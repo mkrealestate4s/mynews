@@ -1,14 +1,28 @@
 {
   "schema": 1,
-  "updated_at": "2026-11-30T07:00:00+09:00",
+  "updated_at": "2026-12-01T07:00:00+09:00",
   "note": "발행 후보 목록(최신이 위). 프로그램은 status가 designated·pending 인 항목 중 로컬 posted.log에 없는 것만 처리하고, 처리 후 slug를 posted.log에 기록한다. title.txt는 designated 항목의 제목 3줄 사본이다. status 어휘: designated=오늘 발행할 글, pending=아직 발행하지 않은 밀린 글, posted=발행 완료(재발행 금지), dropped=발행하지 않기로 결정한 글(dropped_reason 참고). 당일 manifest(job_id)로 발행한 글은 fetch_queue가 slug로 조회해 걸러내지 못하므로, 다음 날 designated를 내릴 때 pending이 아니라 posted로 내린다.",
   "items": [
+    {
+      "slug": "2026-12-01-ansan-jugong4-hoban",
+      "report_no": 144,
+      "date": "2026-12-01",
+      "keyword": "안산 주공4단지 재건축 시공사 호반건설 (11/29 총회) · 공사비 약 3,712억 · 지하2~35층 8개 동 1,117가구 · 가구당 약 3억3,200만 · 호반 올해 안산 두 번째(고잔연립6 1,965억)",
+      "status": "designated",
+      "titles": [
+        "안산 주공4단지 재건축, 시공사 호반건설 3,712억",
+        "안산 주공4단지, 호반건설로 정해졌는데 착공은 언제?",
+        "안산 주공4단지 재건축 공사비·가구수·남은 단계 총정리"
+      ],
+      "job_id": "2026-12-01-ansan-jugong4-hoban-01",
+      "body_url": "https://mkrealestate4s.github.io/mynews/publish/2026-12-01-ansan-jugong4-hoban.txt"
+    },
     {
       "slug": "2026-11-30-dec-week1-wangsuk",
       "report_no": 143,
       "date": "2026-11-30",
       "keyword": "12월 첫째 주 청약 전국 12곳 4,215가구(전주 6,295) · 왕숙 한신더휴 센텀 379가구 59㎡ 최고 6억750만 특공 11/30·1순위 12/1 · 더샵 천안라크원 1,032 · 서초 롯데캐슬 아트팰리스 146가구 견본주택 12/4",
-      "status": "designated",
+      "status": "posted",
       "titles": [
         "12월 첫째 주 청약 일정, 왕숙 379가구 오늘 특공",
         "왕숙 한신더휴 센텀, 6억대 3기 신도시 넣어도 될까?",
