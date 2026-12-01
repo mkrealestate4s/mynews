@@ -1,57 +1,57 @@
 {
   "schema": 1,
-  "job_id": "2026-12-01-jongbu-2026-rise-x1",
+  "job_id": "2026-12-02-jeonse-loan-nonresident-01",
   "status": "ready",
   "mode": "draft",
-  "requested_at": "2026-12-01T19:30:00+09:00",
+  "requested_at": "2026-12-02T07:30:00+09:00",
   "post": {
-    "report_no": 145,
-    "slug": "2026-12-01-jongbu-2026-rise",
-    "title": "2026 종부세, 1주택자 세금 118% 늘었다",
+    "report_no": 146,
+    "slug": "2026-12-02-jeonse-loan-nonresident",
+    "title": "비거주 1주택자 전세대출, 1월부터 막힌다",
     "title_alts": [
-      "2026 종부세 고지서, 내년엔 더 오를까?",
-      "2026 종부세 대상자·세액·분납 총정리"
+      "비거주 1주택자 전세대출, 내 대출도 막힐까?",
+      "비거주 1주택자 전세대출 대상·예외·연장 총정리"
     ],
-    "body_url": "https://mkrealestate4s.github.io/mynews/publish/2026-12-01-jongbu-2026-rise.txt",
+    "body_url": "https://mkrealestate4s.github.io/mynews/publish/2026-12-02-jeonse-loan-nonresident.txt",
     "body_encoding": "utf-8",
     "image_theme": "white",
     "images": [
       {
         "n": 1,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/jb26-01-cover.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/jsl-01-cover.png"
       },
       {
         "n": 2,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/jb26-02-people.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/jsl-02-who.png"
       },
       {
         "n": 3,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/jb26-03-rate.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/jsl-03-ratio.png"
       },
       {
         "n": 4,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/jb26-04-seoul.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/jsl-04-when.png"
       },
       {
         "n": 5,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/jb26-05-2027.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/jsl-05-example.png"
       },
       {
         "n": 6,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/jb26-06-check.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/jsl-06-check.png"
       }
     ],
     "tags": [
-      "2026종부세",
-      "종부세",
-      "종합부동산세",
-      "종부세고지서",
-      "종부세분납",
-      "종부세납부",
-      "1주택자종부세",
-      "공정시장가액비율",
-      "종부세개편",
-      "보유세"
+      "비거주1주택자전세대출",
+      "전세대출",
+      "전세대출규제",
+      "1주택자전세대출",
+      "전세대출보증",
+      "전세보증비율",
+      "전세대출만기연장",
+      "갭투자",
+      "실거주이력",
+      "금융종합대책"
     ]
   }
 }

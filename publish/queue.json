@@ -1,14 +1,28 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-01T19:30:00+09:00",
+  "updated_at": "2026-12-02T07:30:00+09:00",
   "note": "발행 후보 목록(최신이 위). 프로그램은 status가 designated·pending 인 항목 중 로컬 posted.log에 없는 것만 처리하고, 처리 후 slug를 posted.log에 기록한다. title.txt는 designated 항목의 제목 3줄 사본이다. status 어휘: designated=오늘 발행할 글, pending=아직 발행하지 않은 밀린 글, posted=발행 완료(재발행 금지), dropped=발행하지 않기로 결정한 글(dropped_reason 참고). 당일 manifest(job_id)로 발행한 글은 fetch_queue가 slug로 조회해 걸러내지 못하므로, 다음 날 designated를 내릴 때 pending이 아니라 posted로 내린다.",
   "items": [
+    {
+      "slug": "2026-12-02-jeonse-loan-nonresident",
+      "report_no": 146,
+      "date": "2026-12-02",
+      "keyword": "비거주 1주택자 전세대출 · 2027-01-01 시행 D-30 · 수도권·규제지역 아파트 1채 세 줌 + 부부 실거주 이력 없음 · 신규·만기연장 제한 · 영향권 6만건 9조3천억 · 1주택 보증비율 80→70%(지방 90→80) · 예외: 실거주 이력·임대차 승계·퇴거 6개월 · 금융위 8/13 금융 종합대책",
+      "status": "designated",
+      "titles": [
+        "비거주 1주택자 전세대출, 1월부터 막힌다",
+        "비거주 1주택자 전세대출, 내 대출도 막힐까?",
+        "비거주 1주택자 전세대출 대상·예외·연장 총정리"
+      ],
+      "job_id": "2026-12-02-jeonse-loan-nonresident-01",
+      "body_url": "https://mkrealestate4s.github.io/mynews/publish/2026-12-02-jeonse-loan-nonresident.txt"
+    },
     {
       "slug": "2026-12-01-jongbu-2026-rise",
       "report_no": 145,
       "date": "2026-12-01",
       "keyword": "2026 종부세 · 종합부동산세 2025년 대비 상승률 · 주택분 72만6천명(+34.5%) 2조3천억(+35.3%) · 1세대 1주택 23만1천명(+53.0%) 3,660억(+118.0%) 1인당 158만6천원 · 서울 45만9천명 · 2027 실거주 14억·비거주 12억·비율 70% 재경위 11/30 · 분납 250만원 초과 12/15 · 추가 발행 x1(공장 블로그 요청 #7)",
-      "status": "designated",
+      "status": "posted",
       "titles": [
         "2026 종부세, 1주택자 세금 118% 늘었다",
         "2026 종부세 고지서, 내년엔 더 오를까?",
