@@ -1,14 +1,28 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-02T07:30:00+09:00",
+  "updated_at": "2026-12-03T07:30:00+09:00",
   "note": "발행 후보 목록(최신이 위). 프로그램은 status가 designated·pending 인 항목 중 로컬 posted.log에 없는 것만 처리하고, 처리 후 slug를 posted.log에 기록한다. title.txt는 designated 항목의 제목 3줄 사본이다. status 어휘: designated=오늘 발행할 글, pending=아직 발행하지 않은 밀린 글, posted=발행 완료(재발행 금지), dropped=발행하지 않기로 결정한 글(dropped_reason 참고). 당일 manifest(job_id)로 발행한 글은 fetch_queue가 slug로 조회해 걸러내지 못하므로, 다음 날 designated를 내릴 때 pending이 아니라 posted로 내린다.",
   "items": [
+    {
+      "slug": "2026-12-03-banpo124-price-review",
+      "report_no": 147,
+      "date": "2026-12-03",
+      "keyword": "디에이치 반포124 분양가 재심의 · 12/4 14시 서초구 분양가심의위 D-1 · 11/18 보류(가산비용 재검토·소명자료) · 모집공고 11/27 예정→미정 · 조합 요구 3.3㎡당 1억+ · 시장 전망 8,000만+ · 84㎡ 27.2억~34억 · 원베일리 84㎡ 70~72억(2025) · 25억 초과 대출 2억",
+      "status": "designated",
+      "titles": [
+        "디에이치 반포124 분양가, 내일 재심의",
+        "디에이치 반포124 분양가, 3.3㎡당 1억 넘을까?",
+        "디에이치 반포124 재심의·분양가·자금 총정리"
+      ],
+      "job_id": "2026-12-03-banpo124-price-review-01",
+      "body_url": "https://mkrealestate4s.github.io/mynews/publish/2026-12-03-banpo124-price-review.txt"
+    },
     {
       "slug": "2026-12-02-jeonse-loan-nonresident",
       "report_no": 146,
       "date": "2026-12-02",
       "keyword": "비거주 1주택자 전세대출 · 2027-01-01 시행 D-30 · 수도권·규제지역 아파트 1채 세 줌 + 부부 실거주 이력 없음 · 신규·만기연장 제한 · 영향권 6만건 9조3천억 · 1주택 보증비율 80→70%(지방 90→80) · 예외: 실거주 이력·임대차 승계·퇴거 6개월 · 금융위 8/13 금융 종합대책",
-      "status": "designated",
+      "status": "posted",
       "titles": [
         "비거주 1주택자 전세대출, 1월부터 막힌다",
         "비거주 1주택자 전세대출, 내 대출도 막힐까?",
