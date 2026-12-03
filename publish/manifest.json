@@ -1,57 +1,57 @@
 {
   "schema": 1,
-  "job_id": "2026-12-03-banpo124-price-review-01",
+  "job_id": "2026-12-04-seoul-95weeks-01",
   "status": "ready",
   "mode": "draft",
-  "requested_at": "2026-12-03T07:30:00+09:00",
+  "requested_at": "2026-12-04T07:30:00+09:00",
   "post": {
-    "report_no": 147,
-    "slug": "2026-12-03-banpo124-price-review",
-    "title": "디에이치 반포124 분양가, 내일 재심의",
+    "report_no": 148,
+    "slug": "2026-12-04-seoul-95weeks",
+    "title": "서울 아파트값 95주 만에 하락, 전셋값은 아닙니다",
     "title_alts": [
-      "디에이치 반포124 분양가, 3.3㎡당 1억 넘을까?",
-      "디에이치 반포124 재심의·분양가·자금 총정리"
+      "서울 아파트값 꺾였는데, 전세는 왜 또 올랐을까?",
+      "서울 아파트값·전셋값 구별 변동률 총정리"
     ],
-    "body_url": "https://mkrealestate4s.github.io/mynews/publish/2026-12-03-banpo124-price-review.txt",
+    "body_url": "https://mkrealestate4s.github.io/mynews/publish/2026-12-04-seoul-95weeks.txt",
     "body_encoding": "utf-8",
     "image_theme": "white",
     "images": [
       {
         "n": 1,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/dbr-01-cover.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/s95w-01-cover.png"
       },
       {
         "n": 2,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/dbr-02-vs.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/s95w-02-dates.png"
       },
       {
         "n": 3,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/dbr-03-when.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/s95w-03-gangnam.png"
       },
       {
         "n": 4,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/dbr-04-gap.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/s95w-04-outer.png"
       },
       {
         "n": 5,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/dbr-05-cash.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/s95w-05-jeonse.png"
       },
       {
         "n": 6,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/dbr-06-check.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/s95w-06-check.png"
       }
     ],
     "tags": [
-      "디에이치반포124",
-      "반포124",
-      "분양가심의",
-      "반포주공1단지",
-      "래미안원베일리",
-      "반포청약",
-      "분양가상한제",
-      "로또청약",
-      "서초구청약",
-      "현대건설"
+      "서울아파트값",
+      "서울집값하락",
+      "서울전셋값",
+      "부동산원주간동향",
+      "송파아파트값",
+      "강남아파트값",
+      "성북전세",
+      "노원전세",
+      "토지거래허가구역",
+      "전세난"
     ]
   }
 }

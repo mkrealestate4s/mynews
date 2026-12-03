@@ -1,14 +1,28 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-03T07:30:00+09:00",
+  "updated_at": "2026-12-04T07:30:00+09:00",
   "note": "발행 후보 목록(최신이 위). 프로그램은 status가 designated·pending 인 항목 중 로컬 posted.log에 없는 것만 처리하고, 처리 후 slug를 posted.log에 기록한다. title.txt는 designated 항목의 제목 3줄 사본이다. status 어휘: designated=오늘 발행할 글, pending=아직 발행하지 않은 밀린 글, posted=발행 완료(재발행 금지), dropped=발행하지 않기로 결정한 글(dropped_reason 참고). 당일 manifest(job_id)로 발행한 글은 fetch_queue가 slug로 조회해 걸러내지 못하므로, 다음 날 designated를 내릴 때 pending이 아니라 posted로 내린다.",
   "items": [
+    {
+      "slug": "2026-12-04-seoul-95weeks",
+      "report_no": 148,
+      "date": "2026-12-04",
+      "keyword": "서울 아파트값 95주 만에 하락 · 부동산원 11/30 기준(12/3 발표) 서울 −0.01% · 송파 −0.57 강남 −0.35 서초 −0.28 · 노원 +0.21 성북 +0.20 · 전세 +0.09% 95주째 · 성북 +0.24 도봉 +0.23 금천 +0.21 · 올해 전세 9.68% vs 매매 8.91% · 성북 전세 17.2%",
+      "status": "designated",
+      "titles": [
+        "서울 아파트값 95주 만에 하락, 전셋값은 아닙니다",
+        "서울 아파트값 꺾였는데, 전세는 왜 또 올랐을까?",
+        "서울 아파트값·전셋값 구별 변동률 총정리"
+      ],
+      "job_id": "2026-12-04-seoul-95weeks-01",
+      "body_url": "https://mkrealestate4s.github.io/mynews/publish/2026-12-04-seoul-95weeks.txt"
+    },
     {
       "slug": "2026-12-03-banpo124-price-review",
       "report_no": 147,
       "date": "2026-12-03",
       "keyword": "디에이치 반포124 분양가 재심의 · 12/4 14시 서초구 분양가심의위 D-1 · 11/18 보류(가산비용 재검토·소명자료) · 모집공고 11/27 예정→미정 · 조합 요구 3.3㎡당 1억+ · 시장 전망 8,000만+ · 84㎡ 27.2억~34억 · 원베일리 84㎡ 70~72억(2025) · 25억 초과 대출 2억",
-      "status": "designated",
+      "status": "posted",
       "titles": [
         "디에이치 반포124 분양가, 내일 재심의",
         "디에이치 반포124 분양가, 3.3㎡당 1억 넘을까?",
