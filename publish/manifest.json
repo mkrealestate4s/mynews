@@ -1,57 +1,57 @@
 {
   "schema": 1,
-  "job_id": "2026-12-04-seoul-95weeks-01",
+  "job_id": "2026-12-05-yeouido-samik-01",
   "status": "ready",
   "mode": "draft",
-  "requested_at": "2026-12-04T07:30:00+09:00",
+  "requested_at": "2026-12-05T07:20:00+09:00",
   "post": {
-    "report_no": 148,
-    "slug": "2026-12-04-seoul-95weeks",
-    "title": "서울 아파트값 95주 만에 하락, 전셋값은 아닙니다",
+    "report_no": 149,
+    "slug": "2026-12-05-yeouido-samik",
+    "title": "여의도 재건축, 삼익 오늘·은하 내일 시공사 선정 회의",
     "title_alts": [
-      "서울 아파트값 꺾였는데, 전세는 왜 또 올랐을까?",
-      "서울 아파트값·전셋값 구별 변동률 총정리"
+      "여의도 재건축 삼익·은하, GS건설 혼자 왔는데 괜찮을까?",
+      "여의도 재건축 17곳 시공사·일정 총정리"
     ],
-    "body_url": "https://mkrealestate4s.github.io/mynews/publish/2026-12-04-seoul-95weeks.txt",
+    "body_url": "https://mkrealestate4s.github.io/mynews/publish/2026-12-05-yeouido-samik.txt",
     "body_encoding": "utf-8",
     "image_theme": "white",
     "images": [
       {
         "n": 1,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/s95w-01-cover.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/ysg1205-01-cover.png"
       },
       {
         "n": 2,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/s95w-02-dates.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/ysg1205-02-dates.png"
       },
       {
         "n": 3,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/s95w-03-gangnam.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/ysg1205-03-cost.png"
       },
       {
         "n": 4,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/s95w-04-outer.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/ysg1205-04-map.png"
       },
       {
         "n": 5,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/s95w-05-jeonse.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/ysg1205-05-jinju.png"
       },
       {
         "n": 6,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/s95w-06-check.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/ysg1205-06-check.png"
       }
     ],
     "tags": [
-      "서울아파트값",
-      "서울집값하락",
-      "서울전셋값",
-      "부동산원주간동향",
-      "송파아파트값",
-      "강남아파트값",
-      "성북전세",
-      "노원전세",
-      "토지거래허가구역",
-      "전세난"
+      "여의도재건축",
+      "여의도삼익아파트",
+      "여의도은하아파트",
+      "GS건설",
+      "여의도진주아파트",
+      "DL이앤씨",
+      "영등포재건축",
+      "시공사선정",
+      "신탁방식재건축",
+      "여의도시범아파트"
     ]
   }
 }
