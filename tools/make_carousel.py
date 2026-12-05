@@ -27,7 +27,7 @@ body{padding:92px 92px 200px}
 .footwrap{bottom:66px}
 .mid{padding:20px 0}
 .top{align-items:center}
-.pnum{font-size:27px;display:flex;align-items:baseline;gap:4px}
+.pnum{font-size:27px;display:flex;align-items:baseline;gap:4px;visibility:visible!important}
 .pnum b{font-size:92px;font-weight:900;line-height:.9;letter-spacing:-.03em;
   color:var(--accent);font-family:inherit}
 """ + VFRAME_CSS
