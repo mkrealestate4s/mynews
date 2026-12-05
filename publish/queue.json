@@ -1,14 +1,28 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-05T07:20:00+09:00",
+  "updated_at": "2026-12-05T12:30:00+09:00",
   "note": "발행 후보 목록(최신이 위). 프로그램은 status가 designated·pending 인 항목 중 로컬 posted.log에 없는 것만 처리하고, 처리 후 slug를 posted.log에 기록한다. title.txt는 designated 항목의 제목 3줄 사본이다. status 어휘: designated=오늘 발행할 글, pending=아직 발행하지 않은 밀린 글, posted=발행 완료(재발행 금지), dropped=발행하지 않기로 결정한 글(dropped_reason 참고). 당일 manifest(job_id)로 발행한 글은 fetch_queue가 slug로 조회해 걸러내지 못하므로, 다음 날 designated를 내릴 때 pending이 아니라 posted로 내린다.",
   "items": [
+    {
+      "slug": "2026-12-05-gtx-de-route",
+      "report_no": 150,
+      "date": "2026-12-05",
+      "keyword": "GTX-D·E 노선 · 5차 국가철도망 구축계획 수립안 12/4 공청회 · 신규 103조6천억(지방 53.7·수도권 35.9·전국물류 14) · GTX-D·E·F 21조6천억 · D 김포·인천공항~부천대장~강남권~하남교산~팔당·원주 · E 인천공항~부천대장~연신내~덕소 · F 순환 · 부천~강남 55→18분 · 김포~강동 78→35분 · 12월 중 고시 · 추가 발행 x1(공장 블로그 요청 #9)",
+      "status": "designated",
+      "titles": [
+        "GTX-D·E 노선, 우리 동네 지나갈까",
+        "GTX-D·E 노선 발표, 역 생기는 동네 확정일까?",
+        "GTX-D·E·F 노선 지나는 지역·일정 총정리"
+      ],
+      "job_id": "2026-12-05-gtx-de-route-x1",
+      "body_url": "https://mkrealestate4s.github.io/mynews/publish/2026-12-05-gtx-de-route.txt"
+    },
     {
       "slug": "2026-12-05-yeouido-samik",
       "report_no": 149,
       "date": "2026-12-05",
       "keyword": "여의도 재건축 · 삼익 12/5 · 은하 12/6 토지등소유자 전체회의(시공사 선정, GS건설 단독 2회) · 예정 공사비 은하 5,373억 삼익 5,280억 합 1조653억 · 3.3㎡당 1,050만원 · 삼익 630가구 은하 672가구 · 여의도 17곳 중 10곳(확정 7·진행 3) · 진주 11/30 DL이앤씨 단독 유찰 1,260만원",
-      "status": "designated",
+      "status": "posted",
       "titles": [
         "여의도 재건축, 삼익 오늘·은하 내일 시공사 선정 회의",
         "여의도 재건축 삼익·은하, GS건설 혼자 왔는데 괜찮을까?",

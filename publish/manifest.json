@@ -1,57 +1,57 @@
 {
   "schema": 1,
-  "job_id": "2026-12-05-yeouido-samik-01",
+  "job_id": "2026-12-05-gtx-de-route-x1",
   "status": "ready",
   "mode": "draft",
-  "requested_at": "2026-12-05T07:20:00+09:00",
+  "requested_at": "2026-12-05T12:30:00+09:00",
   "post": {
-    "report_no": 149,
-    "slug": "2026-12-05-yeouido-samik",
-    "title": "여의도 재건축, 삼익 오늘·은하 내일 시공사 선정 회의",
+    "report_no": 150,
+    "slug": "2026-12-05-gtx-de-route",
+    "title": "GTX-D·E 노선, 우리 동네 지나갈까",
     "title_alts": [
-      "여의도 재건축 삼익·은하, GS건설 혼자 왔는데 괜찮을까?",
-      "여의도 재건축 17곳 시공사·일정 총정리"
+      "GTX-D·E 노선 발표, 역 생기는 동네 확정일까?",
+      "GTX-D·E·F 노선 지나는 지역·일정 총정리"
     ],
-    "body_url": "https://mkrealestate4s.github.io/mynews/publish/2026-12-05-yeouido-samik.txt",
+    "body_url": "https://mkrealestate4s.github.io/mynews/publish/2026-12-05-gtx-de-route.txt",
     "body_encoding": "utf-8",
     "image_theme": "white",
     "images": [
       {
         "n": 1,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/ysg1205-01-cover.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/gtx1205-01-cover.png"
       },
       {
         "n": 2,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/ysg1205-02-dates.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/gtx1205-02-dates.png"
       },
       {
         "n": 3,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/ysg1205-03-cost.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/gtx1205-03-route-d.png"
       },
       {
         "n": 4,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/ysg1205-04-map.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/gtx1205-04-route-ef.png"
       },
       {
         "n": 5,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/ysg1205-05-jinju.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/gtx1205-05-time.png"
       },
       {
         "n": 6,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/ysg1205-06-check.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/gtx1205-06-check.png"
       }
     ],
     "tags": [
-      "여의도재건축",
-      "여의도삼익아파트",
-      "여의도은하아파트",
-      "GS건설",
-      "여의도진주아파트",
-      "DL이앤씨",
-      "영등포재건축",
-      "시공사선정",
-      "신탁방식재건축",
-      "여의도시범아파트"
+      "GTX-D·E 노선",
+      "GTX-D",
+      "GTX-E",
+      "GTX-F",
+      "국가철도망구축계획",
+      "김포GTX",
+      "부천대장",
+      "하남교산",
+      "남양주덕소",
+      "연신내GTX"
     ]
   }
 }
