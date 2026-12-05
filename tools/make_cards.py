@@ -279,15 +279,8 @@ def render(slug, cards, extra_css="", outbase=None, themes=None, eyebrow=None):
         eb = EYEBROW_INSTA if insta else (eyebrow or "")
         for name, body in cards.items():
             body = body.replace("{{BRAND}}", brand).replace("{{EYEBROW}}", eb)
-            # 블로그 카드에는 '01 / 06' 번호를 안 보인다 (2026-12-05 사용자 "표지 숫자 빼자" →
-            # "페이지 번호가 카드뉴스 넘김 화면의 복사·저장 버튼과 겹친다"). 자리는 두고 숨김 —
-            # 인스타 캐러셀(make_carousel)은 갤러리 순서 근거라 다시 보이게 덮어쓴다.
-            h = head.replace("</style>", NO_PNUM + "</style>", 1)
-            (outdir / f"{slug}-{name}.html").write_text(h + body + FOOT, encoding="utf-8")
+            (outdir / f"{slug}-{name}.html").write_text(head + body + FOOT, encoding="utf-8")
         print("wrote", theme)
-
-NO_PNUM = ".top .pnum{visibility:hidden}"
-
 
 def top(pnum):
     return ('<div class="top"><div class="eyebrow">2026 · 7월 부동산 키워드 리포트</div>'

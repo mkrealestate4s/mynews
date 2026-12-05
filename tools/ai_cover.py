@@ -34,7 +34,10 @@ COVER_ART_CSS = (
     ".cover-art::before{content:'';position:absolute;left:0;right:0;top:0;height:160px;z-index:1;"
     "background:linear-gradient(to bottom,rgba(0,0,0,.5),rgba(0,0,0,0))}"
     ".cover-art~.top{position:relative;z-index:2}"
-    ".cover-art~.top .eyebrow,.cover-art~.top .pnum{color:#fff}"
+    ".cover-art~.top .eyebrow{color:#fff}"
+    # AI 그림 표지에는 '01 / 06' 번호를 안 보인다 (2026-12-05 사용자 "이미지로 만든 표지에만 페이지번호 빼자").
+    # 인스타 캐러셀(make_carousel)은 갤러리 순서 근거라 !important 로 다시 보이게 한다.
+    ".cover-art~.top .pnum{visibility:hidden}"
     ".cover-art~.mid{justify-content:flex-start!important;margin-top:330px}"
     ".cover-art~.mid h1{font-size:68px!important;margin:6px 0 16px!important}"
 )
