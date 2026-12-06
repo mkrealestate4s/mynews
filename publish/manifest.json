@@ -1,57 +1,57 @@
 {
   "schema": 1,
-  "job_id": "2026-12-06-apgujeong-185-01",
+  "job_id": "2026-12-07-cheongyak-dec-wk2-01",
   "status": "ready",
   "mode": "draft",
-  "requested_at": "2026-12-06T07:10:00+09:00",
+  "requested_at": "2026-12-07T07:10:00+09:00",
   "post": {
-    "report_no": 151,
-    "slug": "2026-12-06-apgujeong-185",
-    "title": "압구정 현대 185억 거래, 실거래가엔 왜 안 떴나",
+    "report_no": 152,
+    "slug": "2026-12-07-cheongyak-dec-wk2",
+    "title": "12월 둘째 주 청약 일정, 발표일 겹치면 무효",
     "title_alts": [
-      "압구정 현대 185억, 151일 동안 안 보인 이유는?",
-      "압구정 현대 실거래가 185억·120억 비교 총정리"
+      "12월 둘째 주 청약, 세종·위례 같이 넣어도 될까?",
+      "12월 둘째 주 청약 일정·발표일·분양가 총정리"
     ],
-    "body_url": "https://mkrealestate4s.github.io/mynews/publish/2026-12-06-apgujeong-185.txt",
+    "body_url": "https://mkrealestate4s.github.io/mynews/publish/2026-12-07-cheongyak-dec-wk2.txt",
     "body_encoding": "utf-8",
     "image_theme": "white",
     "images": [
       {
         "n": 1,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/apg1206-01-cover.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/dw21207-01-cover.png"
       },
       {
         "n": 2,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/apg1206-02-dates.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/dw21207-02-dates.png"
       },
       {
         "n": 3,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/apg1206-03-hd2.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/dw21207-03-big.png"
       },
       {
         "n": 4,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/apg1206-04-pyeong.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/dw21207-04-banpo.png"
       },
       {
         "n": 5,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/apg1206-05-why.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/dw21207-05-record.png"
       },
       {
         "n": 6,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/apg1206-06-check.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/dw21207-06-check.png"
       }
     ],
     "tags": [
-      "압구정 현대 185억",
-      "압구정현대",
-      "압구정현대7차",
-      "압구정현대2차",
-      "압구정재건축",
-      "실거래가",
-      "실거래가공개시스템",
-      "신고가",
-      "강남아파트",
-      "토지거래허가구역"
+      "12월 둘째 주 청약 일정",
+      "청약일정",
+      "세종스마트시티 엘 수자인",
+      "일광 THE S",
+      "경북도청 푸르지오 퍼스티온",
+      "동일하이빌 파크밸리",
+      "호반써밋 에디션 위례",
+      "브릭스 방배",
+      "디에이치 반포124",
+      "분양가상한제"
     ]
   }
 }
