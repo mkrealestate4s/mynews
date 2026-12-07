@@ -1,57 +1,57 @@
 {
   "schema": 1,
-  "job_id": "2026-12-07-cheongyak-dec-wk2-01",
+  "job_id": "2026-12-08-mokdong8-daewoo-01",
   "status": "ready",
   "mode": "draft",
-  "requested_at": "2026-12-07T07:10:00+09:00",
+  "requested_at": "2026-12-08T07:20:00+09:00",
   "post": {
-    "report_no": 152,
-    "slug": "2026-12-07-cheongyak-dec-wk2",
-    "title": "12월 둘째 주 청약 일정, 발표일 겹치면 무효",
+    "report_no": 153,
+    "slug": "2026-12-08-mokdong8-daewoo",
+    "title": "목동8단지 재건축 총회 D-4, 대우건설 단독",
     "title_alts": [
-      "12월 둘째 주 청약, 세종·위례 같이 넣어도 될까?",
-      "12월 둘째 주 청약 일정·발표일·분양가 총정리"
+      "목동8단지 재건축, 분담금 6년 미뤄도 될까?",
+      "목동8단지 재건축 시공사 총회 일정·공사비 총정리"
     ],
-    "body_url": "https://mkrealestate4s.github.io/mynews/publish/2026-12-07-cheongyak-dec-wk2.txt",
+    "body_url": "https://mkrealestate4s.github.io/mynews/publish/2026-12-08-mokdong8-daewoo.txt",
     "body_encoding": "utf-8",
     "image_theme": "white",
     "images": [
       {
         "n": 1,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/dw21207-01-cover.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/mk81208-01-cover.png"
       },
       {
         "n": 2,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/dw21207-02-dates.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/mk81208-02-flow.png"
       },
       {
         "n": 3,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/dw21207-03-big.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/mk81208-03-cost.png"
       },
       {
         "n": 4,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/dw21207-04-banpo.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/mk81208-04-defer.png"
       },
       {
         "n": 5,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/dw21207-05-record.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/mk81208-05-plan.png"
       },
       {
         "n": 6,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/dw21207-06-check.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/mk81208-06-check.png"
       }
     ],
     "tags": [
-      "12월 둘째 주 청약 일정",
-      "청약일정",
-      "세종스마트시티 엘 수자인",
-      "일광 THE S",
-      "경북도청 푸르지오 퍼스티온",
-      "동일하이빌 파크밸리",
-      "호반써밋 에디션 위례",
-      "브릭스 방배",
-      "디에이치 반포124",
-      "분양가상한제"
+      "목동8단지 재건축",
+      "목동8단지",
+      "목동 재건축",
+      "대우건설",
+      "써밋 디아보",
+      "시공사 선정 총회",
+      "분담금 유예",
+      "재건축 공사비",
+      "양천구 재건축",
+      "신월시영"
     ]
   }
 }

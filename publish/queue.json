@@ -1,14 +1,28 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-07T07:10:00+09:00",
+  "updated_at": "2026-12-08T07:20:00+09:00",
   "note": "발행 후보 목록(최신이 위). 프로그램은 status가 designated·pending 인 항목 중 로컬 posted.log에 없는 것만 처리하고, 처리 후 slug를 posted.log에 기록한다. title.txt는 designated 항목의 제목 3줄 사본이다. status 어휘: designated=오늘 발행할 글, pending=아직 발행하지 않은 밀린 글, posted=발행 완료(재발행 금지), dropped=발행하지 않기로 결정한 글(dropped_reason 참고). 당일 manifest(job_id)로 발행한 글은 fetch_queue가 slug로 조회해 걸러내지 못하므로, 다음 날 designated를 내릴 때 pending이 아니라 posted로 내린다.",
   "items": [
+    {
+      "slug": "2026-12-08-mokdong8-daewoo",
+      "report_no": 153,
+      "date": "2026-12-08",
+      "keyword": "목동8단지 재건축 · 12/12 시공사 선정 총회 D-4 · 대우건설 단독 · 3.3㎡당 954만(예정가 965만) · 분담금 최대 6년 유예(6·12단지 4년) · 1,847가구 49층 · 공사비 약 1조1,119억 · 같은 날 신월시영",
+      "status": "designated",
+      "titles": [
+        "목동8단지 재건축 총회 D-4, 대우건설 단독",
+        "목동8단지 재건축, 분담금 6년 미뤄도 될까?",
+        "목동8단지 재건축 시공사 총회 일정·공사비 총정리"
+      ],
+      "job_id": "2026-12-08-mokdong8-daewoo-01",
+      "body_url": "https://mkrealestate4s.github.io/mynews/publish/2026-12-08-mokdong8-daewoo.txt"
+    },
     {
       "slug": "2026-12-07-cheongyak-dec-wk2",
       "report_no": 152,
       "date": "2026-12-07",
       "keyword": "12월 둘째 주 청약 일정 · 전국 12곳 9,666가구(리얼투데이) · 대단지 3곳 5,324(세종 엘 수자인 2,191·일광 THE S 1,968·경북도청 푸르지오 1,165) · 8일 세종 1순위·위례·송도 · 9일 용인 동일하이빌 661 · 11일 브릭스 방배 · 15일 발표 6곳 겹침 · 반포124 3.3㎡당 9,768만 확정, 17일 공고·28일 특공 예정",
-      "status": "designated",
+      "status": "posted",
       "titles": [
         "12월 둘째 주 청약 일정, 발표일 겹치면 무효",
         "12월 둘째 주 청약, 세종·위례 같이 넣어도 될까?",
