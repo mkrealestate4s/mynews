@@ -1,14 +1,28 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-08T07:20:00+09:00",
+  "updated_at": "2026-12-09T07:25:00+09:00",
   "note": "발행 후보 목록(최신이 위). 프로그램은 status가 designated·pending 인 항목 중 로컬 posted.log에 없는 것만 처리하고, 처리 후 slug를 posted.log에 기록한다. title.txt는 designated 항목의 제목 3줄 사본이다. status 어휘: designated=오늘 발행할 글, pending=아직 발행하지 않은 밀린 글, posted=발행 완료(재발행 금지), dropped=발행하지 않기로 결정한 글(dropped_reason 참고). 당일 manifest(job_id)로 발행한 글은 fetch_queue가 slug로 조회해 걸러내지 못하므로, 다음 날 designated를 내릴 때 pending이 아니라 posted로 내린다.",
   "items": [
+    {
+      "slug": "2026-12-09-toheo-extension",
+      "report_no": 154,
+      "date": "2026-12-09",
+      "keyword": "토지거래허가구역 연장 · 12/31 만료 D-22 · 서울 25개 구 + 경기 12곳 · 정부 연장 가닥(한경 12/7, 발표 전) · 10월 신청 3,947건 · 실거주 유예 신청 2027년 말까지",
+      "status": "designated",
+      "titles": [
+        "토지거래허가구역 연장, 12월 31일 만료 D-22",
+        "토지거래허가구역 연장되면 내 계약은 어떻게 될까?",
+        "토지거래허가구역 연장·실거주 유예 총정리"
+      ],
+      "job_id": "2026-12-09-toheo-extension-01",
+      "body_url": "https://mkrealestate4s.github.io/mynews/publish/2026-12-09-toheo-extension.txt"
+    },
     {
       "slug": "2026-12-08-mokdong8-daewoo",
       "report_no": 153,
       "date": "2026-12-08",
       "keyword": "목동8단지 재건축 · 12/12 시공사 선정 총회 D-4 · 대우건설 단독 · 3.3㎡당 954만(예정가 965만) · 분담금 최대 6년 유예(6·12단지 4년) · 1,847가구 49층 · 공사비 약 1조1,119억 · 같은 날 신월시영",
-      "status": "designated",
+      "status": "posted",
       "titles": [
         "목동8단지 재건축 총회 D-4, 대우건설 단독",
         "목동8단지 재건축, 분담금 6년 미뤄도 될까?",
