@@ -1,14 +1,28 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-09T07:25:00+09:00",
+  "updated_at": "2026-12-10T07:20:00+09:00",
   "note": "발행 후보 목록(최신이 위). 프로그램은 status가 designated·pending 인 항목 중 로컬 posted.log에 없는 것만 처리하고, 처리 후 slug를 posted.log에 기록한다. title.txt는 designated 항목의 제목 3줄 사본이다. status 어휘: designated=오늘 발행할 글, pending=아직 발행하지 않은 밀린 글, posted=발행 완료(재발행 금지), dropped=발행하지 않기로 결정한 글(dropped_reason 참고). 당일 manifest(job_id)로 발행한 글은 fetch_queue가 slug로 조회해 걸러내지 못하므로, 다음 날 designated를 내릴 때 pending이 아니라 posted로 내린다.",
   "items": [
+    {
+      "slug": "2026-12-10-sejong-elsujain",
+      "report_no": 155,
+      "date": "2026-12-10",
+      "keyword": "세종 엘 수자인 · 1순위 1,113가구 8,892건 평균 7.99대 1 · 84A 28.40대 1 · L6·L7 6개 타입 2순위 · 같은 날 사천 0.10대 1 · 84㎡ 최고 6억8,060만",
+      "status": "designated",
+      "titles": [
+        "세종 엘 수자인 1순위 8대 1, 6개 타입은 2순위로",
+        "세종 엘 수자인 2순위, 지금 넣어도 될까?",
+        "세종 엘 수자인 경쟁률·분양가·일정 총정리"
+      ],
+      "job_id": "2026-12-10-sejong-elsujain-01",
+      "body_url": "https://mkrealestate4s.github.io/mynews/publish/2026-12-10-sejong-elsujain.txt"
+    },
     {
       "slug": "2026-12-09-toheo-extension",
       "report_no": 154,
       "date": "2026-12-09",
       "keyword": "토지거래허가구역 연장 · 12/31 만료 D-22 · 서울 25개 구 + 경기 12곳 · 정부 연장 가닥(한경 12/7, 발표 전) · 10월 신청 3,947건 · 실거주 유예 신청 2027년 말까지",
-      "status": "designated",
+      "status": "posted",
       "titles": [
         "토지거래허가구역 연장, 12월 31일 만료 D-22",
         "토지거래허가구역 연장되면 내 계약은 어떻게 될까?",
