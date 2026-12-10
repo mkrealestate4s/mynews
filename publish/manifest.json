@@ -1,57 +1,57 @@
 {
   "schema": 1,
-  "job_id": "2026-12-10-sejong-elsujain-01",
+  "job_id": "2026-12-11-mortgage-riskweight-01",
   "status": "ready",
   "mode": "draft",
-  "requested_at": "2026-12-10T07:20:00+09:00",
+  "requested_at": "2026-12-11T07:15:00+09:00",
   "post": {
-    "report_no": 155,
-    "slug": "2026-12-10-sejong-elsujain",
-    "title": "세종 엘 수자인 1순위 8대 1, 6개 타입은 2순위로",
+    "report_no": 156,
+    "slug": "2026-12-11-mortgage-riskweight",
+    "title": "주담대 위험가중치 4배, 내 한도가 바로 줄진 않습니다",
     "title_alts": [
-      "세종 엘 수자인 2순위, 지금 넣어도 될까?",
-      "세종 엘 수자인 경쟁률·분양가·일정 총정리"
+      "주담대 4억 넘으면 고위험? 내 대출도 해당될까",
+      "주담대 위험가중치 기준·적용 시점 총정리"
     ],
-    "body_url": "https://mkrealestate4s.github.io/mynews/publish/2026-12-10-sejong-elsujain.txt",
+    "body_url": "https://mkrealestate4s.github.io/mynews/publish/2026-12-11-mortgage-riskweight.txt",
     "body_encoding": "utf-8",
     "image_theme": "white",
     "images": [
       {
         "n": 1,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/sjl-01-cover.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/mrw-01-cover.png"
       },
       {
         "n": 2,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/sjl-02-result.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/mrw-02-rule.png"
       },
       {
         "n": 3,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/sjl-03-compare.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/mrw-03-income.png"
       },
       {
         "n": 4,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/sjl-04-price.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/mrw-04-limit.png"
       },
       {
         "n": 5,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/sjl-05-next.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/mrw-05-next.png"
       },
       {
         "n": 6,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/sjl-06-check.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/mrw-06-check.png"
       }
     ],
     "tags": [
-      "세종 엘 수자인",
-      "세종스마트시티 엘 수자인",
-      "세종 청약",
-      "세종 아파트 분양",
-      "합강동",
-      "5-1생활권",
-      "청약 경쟁률",
-      "1순위 청약",
-      "2순위 청약",
-      "BS한양"
+      "주담대 위험가중치",
+      "주담대 규제",
+      "고위험 주담대",
+      "주택담보대출",
+      "DSR 35%",
+      "LTV",
+      "은행 자본규제",
+      "금융위원회",
+      "고가주택 대출",
+      "대출 한도"
     ]
   }
 }

@@ -1,14 +1,28 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-10T07:20:00+09:00",
+  "updated_at": "2026-12-11T07:15:00+09:00",
   "note": "발행 후보 목록(최신이 위). 프로그램은 status가 designated·pending 인 항목 중 로컬 posted.log에 없는 것만 처리하고, 처리 후 slug를 posted.log에 기록한다. title.txt는 designated 항목의 제목 3줄 사본이다. status 어휘: designated=오늘 발행할 글, pending=아직 발행하지 않은 밀린 글, posted=발행 완료(재발행 금지), dropped=발행하지 않기로 결정한 글(dropped_reason 참고). 당일 manifest(job_id)로 발행한 글은 fetch_queue가 slug로 조회해 걸러내지 못하므로, 다음 날 designated를 내릴 때 pending이 아니라 posted로 내린다.",
   "items": [
+    {
+      "slug": "2026-12-11-mortgage-riskweight",
+      "report_no": 156,
+      "date": "2026-12-11",
+      "keyword": "주담대 위험가중치 · 대출 4억·DSR 35% 초과 2배→3배 · 25억 초과·LTV 40% 초과 4배 · 15~25억·LTV 40% 초과 3배 · 3주택 2.5배 · 2027년 1분기 적용 · CET1 −0.03%p",
+      "status": "designated",
+      "titles": [
+        "주담대 위험가중치 4배, 내 한도가 바로 줄진 않습니다",
+        "주담대 4억 넘으면 고위험? 내 대출도 해당될까",
+        "주담대 위험가중치 기준·적용 시점 총정리"
+      ],
+      "job_id": "2026-12-11-mortgage-riskweight-01",
+      "body_url": "https://mkrealestate4s.github.io/mynews/publish/2026-12-11-mortgage-riskweight.txt"
+    },
     {
       "slug": "2026-12-10-sejong-elsujain",
       "report_no": 155,
       "date": "2026-12-10",
       "keyword": "세종 엘 수자인 · 1순위 1,113가구 8,892건 평균 7.99대 1 · 84A 28.40대 1 · L6·L7 6개 타입 2순위 · 같은 날 사천 0.10대 1 · 84㎡ 최고 6억8,060만",
-      "status": "designated",
+      "status": "posted",
       "titles": [
         "세종 엘 수자인 1순위 8대 1, 6개 타입은 2순위로",
         "세종 엘 수자인 2순위, 지금 넣어도 될까?",

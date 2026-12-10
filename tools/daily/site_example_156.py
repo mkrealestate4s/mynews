@@ -1,0 +1,128 @@
+# -*- coding: utf-8 -*-
+"""리포트 #156 (2026-12-11 금 데일리) 등록. 전날 #155 designated 는 posted 로 내린다."""
+import json
+import pathlib
+
+ROOT = pathlib.Path("/home/user/mynews")
+SLUG, PRE, NO, DATE = "2026-12-11-mortgage-riskweight", "mrw", 156, "2026-12-11"
+PREV_DATE, PREV_MARK = "2026-12-10", "\n2026-12-10 · #155"
+PUBDATE = "Fri, 11 Dec 2026 07:15:00 +0900"
+REQ = "2026-12-11T07:15:00+09:00"
+URL = f"https://mkrealestate4s.github.io/mynews/posts/{SLUG}.html"
+KEYWORD = "주담대 위험가중치 · 대출 4억·DSR 35% 초과 2배→3배 · 25억 초과·LTV 40% 초과 4배 · 15~25억·LTV 40% 초과 3배 · 3주택 2.5배 · 2027년 1분기 적용 · CET1 −0.03%p"
+CARDTITLE = "주담대 위험가중치 최대 4배, 내 한도가 바로 줄진 않습니다"
+FULLTITLE = CARDTITLE
+SUMMARY = ("주담대 위험가중치가 대출 4억원·DSR 35%를 함께 넘으면 3배, 25억원 넘는 집에 LTV 40%를 넘으면 4배로 오릅니다. "
+           "은행 자본을 계산하는 기준이라 내 한도·금리는 그대로지만, 은행이 고액 대출을 덜 내줄 수는 있습니다.")
+TITLES = [
+    "주담대 위험가중치 4배, 내 한도가 바로 줄진 않습니다",
+    "주담대 4억 넘으면 고위험? 내 대출도 해당될까",
+    "주담대 위험가중치 기준·적용 시점 총정리",
+]
+TAGS = ["주담대 위험가중치", "주담대 규제", "고위험 주담대", "주택담보대출", "DSR 35%",
+        "LTV", "은행 자본규제", "금융위원회", "고가주택 대출", "대출 한도"]
+CARDFILES = ["01-cover", "02-rule", "03-income", "04-limit", "05-next", "06-check"]
+
+# ── index.html ────────────────────────────────────────────────
+p = ROOT / "index.html"
+t = p.read_text(encoding="utf-8")
+anchor = "<!-- ⬇ 매일 여기 맨 위에 글 카드를 하나씩 추가 -->\n"
+assert t.count(anchor) == 1 and SLUG not in t
+card = f'''{anchor}<a class="post" href="posts/{SLUG}.html">
+  <div class="date">{DATE.replace("-", ".")} · 키워드 리포트 #{NO}</div>
+  <div class="kw">{CARDTITLE}</div>
+  <p>{SUMMARY}</p>
+  <span class="go">리포트 읽기 →</span>
+</a>
+
+'''
+p.write_text(t.replace(anchor, card, 1), encoding="utf-8")
+
+# ── sitemap.xml ───────────────────────────────────────────────
+p = ROOT / "sitemap.xml"
+t = p.read_text(encoding="utf-8")
+assert SLUG not in t
+t = t.replace(f"    <lastmod>{PREV_DATE}</lastmod>\n    <changefreq>daily</changefreq>",
+              f"    <lastmod>{DATE}</lastmod>\n    <changefreq>daily</changefreq>", 1)
+head = "  <url>\n    <loc>https://mkrealestate4s.github.io/mynews/posts/"
+new = (f"  <url>\n    <loc>{URL}</loc>\n    <lastmod>{DATE}</lastmod>\n"
+       f"    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>\n")
+i = t.index(head)
+p.write_text(t[:i] + new + t[i:], encoding="utf-8")
+
+# ── feed.xml ──────────────────────────────────────────────────
+p = ROOT / "feed.xml"
+t = p.read_text(encoding="utf-8")
+assert SLUG not in t
+item = (f"  <item>\n  <title>{FULLTITLE}</title>\n  <link>{URL}</link>\n"
+        f"  <guid>{URL}</guid>\n  <pubDate>{PUBDATE}</pubDate>\n"
+        f"  <description>{SUMMARY}</description>\n</item>\n")
+i = t.index("  <item>")
+p.write_text(t[:i] + item + t[i:], encoding="utf-8")
+
+# ── title.txt (3줄만, 주석·BOM 금지, LF) ───────────────────────
+(ROOT / "title.txt").write_bytes(("\n".join(TITLES) + "\n").encode("utf-8"))
+
+# ── titles-archive.txt ────────────────────────────────────────
+p = ROOT / "titles-archive.txt"
+t = p.read_text(encoding="utf-8")
+block = (f"\n{DATE} · #{NO} · {KEYWORD} · posts/{SLUG}.html\n"
+         f"  ※ title.txt 반영 완료\n"
+         + "".join(f"  {i}) {x}\n" for i, x in enumerate(TITLES, 1)))
+i = t.index(PREV_MARK)
+p.write_text(t[:i] + block + t[i:], encoding="utf-8")
+
+# ── publish/manifest.json ─────────────────────────────────────
+mf = {
+    "schema": 1,
+    "job_id": f"{SLUG}-01",
+    "status": "ready",
+    "mode": "draft",
+    "requested_at": REQ,
+    "post": {
+        "report_no": NO,
+        "slug": SLUG,
+        "title": TITLES[0],
+        "title_alts": TITLES[1:],
+        "body_url": f"https://mkrealestate4s.github.io/mynews/publish/{SLUG}.txt",
+        "body_encoding": "utf-8",
+        "image_theme": "white",
+        "images": [
+            {"n": i, "url": f"https://mkrealestate4s.github.io/mynews/images/cards/white/{PRE}-{n}.png"}
+            for i, n in enumerate(CARDFILES, 1)],
+        "tags": TAGS,
+    },
+}
+(ROOT / "publish/manifest.json").write_text(
+    json.dumps(mf, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+# ── publish/queue.json ────────────────────────────────────────
+p = ROOT / "publish/queue.json"
+q = json.loads(p.read_text(encoding="utf-8"))
+q["updated_at"] = REQ
+for it in q["items"]:
+    if it.get("status") == "designated":
+        it["status"] = "posted"
+assert all(it["slug"] != SLUG for it in q["items"])
+q["items"].insert(0, {
+    "slug": SLUG, "report_no": NO, "date": DATE, "keyword": KEYWORD,
+    "status": "designated", "titles": TITLES, "job_id": f"{SLUG}-01",
+    "body_url": f"https://mkrealestate4s.github.io/mynews/publish/{SLUG}.txt",
+})
+p.write_text(json.dumps(q, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+# ── 검증 ──────────────────────────────────────────────────────
+raw = (ROOT / "title.txt").read_bytes()
+assert not raw.startswith(b"\xef\xbb\xbf") and b"\r" not in raw
+assert len(raw.decode().rstrip("\n").split("\n")) == 3
+assert "—" not in raw.decode()
+mfj = json.loads((ROOT / "publish/manifest.json").read_text(encoding="utf-8"))
+assert mfj["post"]["title"] == raw.decode().split("\n")[0]
+for im in mfj["post"]["images"]:
+    f = ROOT / "images/cards/white" / im["url"].rsplit("/", 1)[1]
+    assert f.exists(), f
+qj = json.loads((ROOT / "publish/queue.json").read_text(encoding="utf-8"))
+assert [it["status"] for it in qj["items"]].count("designated") == 1
+print("index · sitemap · feed · title.txt · archive · manifest · queue 갱신 완료")
+print("title.txt 1행 =", raw.decode().split("\n")[0])
+assert mfj["job_id"].endswith("-01") and len(mfj["post"]["images"]) == 6
