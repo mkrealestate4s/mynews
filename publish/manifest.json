@@ -1,57 +1,57 @@
 {
   "schema": 1,
-  "job_id": "2026-12-11-mortgage-riskweight-01",
+  "job_id": "2026-12-12-jamsil-jangmi-01",
   "status": "ready",
   "mode": "draft",
-  "requested_at": "2026-12-11T07:15:00+09:00",
+  "requested_at": "2026-12-12T07:15:00+09:00",
   "post": {
-    "report_no": 156,
-    "slug": "2026-12-11-mortgage-riskweight",
-    "title": "주담대 위험가중치 4배, 내 한도가 바로 줄진 않습니다",
+    "report_no": 157,
+    "slug": "2026-12-12-jamsil-jangmi",
+    "title": "잠실 장미 재건축 시공사 입찰공고, 총회는 내년 4월",
     "title_alts": [
-      "주담대 4억 넘으면 고위험? 내 대출도 해당될까",
-      "주담대 위험가중치 기준·적용 시점 총정리"
+      "잠실 장미 재건축, 현대건설 단독일까 경쟁일까",
+      "잠실 장미 재건축 일정·가구수·송파 재건축 총정리"
     ],
-    "body_url": "https://mkrealestate4s.github.io/mynews/publish/2026-12-11-mortgage-riskweight.txt",
+    "body_url": "https://mkrealestate4s.github.io/mynews/publish/2026-12-12-jamsil-jangmi.txt",
     "body_encoding": "utf-8",
     "image_theme": "white",
     "images": [
       {
         "n": 1,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/mrw-01-cover.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/jmr-01-cover.png"
       },
       {
         "n": 2,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/mrw-02-rule.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/jmr-02-calendar.png"
       },
       {
         "n": 3,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/mrw-03-income.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/jmr-03-size.png"
       },
       {
         "n": 4,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/mrw-04-limit.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/jmr-04-who.png"
       },
       {
         "n": 5,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/mrw-05-next.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/jmr-05-price.png"
       },
       {
         "n": 6,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/mrw-06-check.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/jmr-06-check.png"
       }
     ],
     "tags": [
-      "주담대 위험가중치",
-      "주담대 규제",
-      "고위험 주담대",
-      "주택담보대출",
-      "DSR 35%",
-      "LTV",
-      "은행 자본규제",
-      "금융위원회",
-      "고가주택 대출",
-      "대출 한도"
+      "잠실 장미 재건축",
+      "잠실 장미아파트",
+      "장미1·2·3차",
+      "송파 재건축",
+      "시공사 입찰공고",
+      "현대건설",
+      "오금현대 재건축",
+      "잠실주공5단지",
+      "송파구",
+      "재건축 일정"
     ]
   }
 }

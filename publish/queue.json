@@ -1,14 +1,28 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-11T07:15:00+09:00",
+  "updated_at": "2026-12-12T07:15:00+09:00",
   "note": "발행 후보 목록(최신이 위). 프로그램은 status가 designated·pending 인 항목 중 로컬 posted.log에 없는 것만 처리하고, 처리 후 slug를 posted.log에 기록한다. title.txt는 designated 항목의 제목 3줄 사본이다. status 어휘: designated=오늘 발행할 글, pending=아직 발행하지 않은 밀린 글, posted=발행 완료(재발행 금지), dropped=발행하지 않기로 결정한 글(dropped_reason 참고). 당일 manifest(job_id)로 발행한 글은 fetch_queue가 slug로 조회해 걸러내지 못하므로, 다음 날 designated를 내릴 때 pending이 아니라 posted로 내린다.",
   "items": [
+    {
+      "slug": "2026-12-12-jamsil-jangmi",
+      "report_no": 157,
+      "date": "2026-12-12",
+      "keyword": "잠실 장미 재건축 · 12/11 시공사 입찰공고 · 연내 현설 · 2027-04-24 총회(계획) · 3,522→5,129가구 최고 49층 · 현대건설 출사표 · 오금현대 2차 입찰 · 송파 −0.58%",
+      "status": "designated",
+      "titles": [
+        "잠실 장미 재건축 시공사 입찰공고, 총회는 내년 4월",
+        "잠실 장미 재건축, 현대건설 단독일까 경쟁일까",
+        "잠실 장미 재건축 일정·가구수·송파 재건축 총정리"
+      ],
+      "job_id": "2026-12-12-jamsil-jangmi-01",
+      "body_url": "https://mkrealestate4s.github.io/mynews/publish/2026-12-12-jamsil-jangmi.txt"
+    },
     {
       "slug": "2026-12-11-mortgage-riskweight",
       "report_no": 156,
       "date": "2026-12-11",
       "keyword": "주담대 위험가중치 · 대출 4억·DSR 35% 초과 2배→3배 · 25억 초과·LTV 40% 초과 4배 · 15~25억·LTV 40% 초과 3배 · 3주택 2.5배 · 2027년 1분기 적용 · CET1 −0.03%p",
-      "status": "designated",
+      "status": "posted",
       "titles": [
         "주담대 위험가중치 4배, 내 한도가 바로 줄진 않습니다",
         "주담대 4억 넘으면 고위험? 내 대출도 해당될까",
