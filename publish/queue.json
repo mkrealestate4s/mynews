@@ -1,14 +1,28 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-13T07:15:00+09:00",
+  "updated_at": "2026-12-14T07:15:00+09:00",
   "note": "발행 후보 목록(최신이 위). 프로그램은 status가 designated·pending 인 항목 중 로컬 posted.log에 없는 것만 처리하고, 처리 후 slug를 posted.log에 기록한다. title.txt는 designated 항목의 제목 3줄 사본이다. status 어휘: designated=오늘 발행할 글, pending=아직 발행하지 않은 밀린 글, posted=발행 완료(재발행 금지), dropped=발행하지 않기로 결정한 글(dropped_reason 참고). 당일 manifest(job_id)로 발행한 글은 fetch_queue가 slug로 조회해 걸러내지 못하므로, 다음 날 designated를 내릴 때 pending이 아니라 posted로 내린다.",
   "items": [
+    {
+      "slug": "2026-12-14-cheongyak-dec-wk3",
+      "report_no": 159,
+      "date": "2026-12-14",
+      "keyword": "12월 셋째 주 청약 일정 · 전국 8곳 1,821가구(전주 9,666) · 수도권 91.8% · 서초 롯데캐슬 아트팰리스 146가구 14일 특공·15일 1순위·23일 발표 · 3.3㎡당 5,029만(서초구 평균 9,616만의 52.3%) · 반포124 공고 17일 예정",
+      "status": "designated",
+      "titles": [
+        "12월 셋째 주 청약 일정, 서울은 서초 한 곳뿐",
+        "서초 롯데캐슬 아트팰리스, 시세 반값이면 넣어도 될까?",
+        "12월 셋째 주 청약 일정·자격·잔금 계산 총정리"
+      ],
+      "job_id": "2026-12-14-cheongyak-dec-wk3-01",
+      "body_url": "https://mkrealestate4s.github.io/mynews/publish/2026-12-14-cheongyak-dec-wk3.txt"
+    },
     {
       "slug": "2026-12-13-seongbuk-jeonse",
       "report_no": 158,
       "date": "2026-12-13",
       "keyword": "성북구 전세 · 2024년 12월 갱신 92건 평균 4억5,567만 → 신규 6억766만(+1억5,199만) · 58개 유형 중 56개 상승 · 성북 누적 17.43% · 서울 전세 96주 연속 · 월 633만",
-      "status": "designated",
+      "status": "posted",
       "titles": [
         "성북구 전세 갱신 끝나면, 같은 집에 1억5천만원 더",
         "성북구 전세 재계약, 갱신권 이미 썼다면 어떻게 될까?",

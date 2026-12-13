@@ -1,57 +1,57 @@
 {
   "schema": 1,
-  "job_id": "2026-12-13-seongbuk-jeonse-01",
+  "job_id": "2026-12-14-cheongyak-dec-wk3-01",
   "status": "ready",
   "mode": "draft",
-  "requested_at": "2026-12-13T07:15:00+09:00",
+  "requested_at": "2026-12-14T07:15:00+09:00",
   "post": {
-    "report_no": 158,
-    "slug": "2026-12-13-seongbuk-jeonse",
-    "title": "성북구 전세 갱신 끝나면, 같은 집에 1억5천만원 더",
+    "report_no": 159,
+    "slug": "2026-12-14-cheongyak-dec-wk3",
+    "title": "12월 셋째 주 청약 일정, 서울은 서초 한 곳뿐",
     "title_alts": [
-      "성북구 전세 재계약, 갱신권 이미 썼다면 어떻게 될까?",
-      "성북구 전세 시세·갱신권·대출 한도 재계약 총정리"
+      "서초 롯데캐슬 아트팰리스, 시세 반값이면 넣어도 될까?",
+      "12월 셋째 주 청약 일정·자격·잔금 계산 총정리"
     ],
-    "body_url": "https://mkrealestate4s.github.io/mynews/publish/2026-12-13-seongbuk-jeonse.txt",
+    "body_url": "https://mkrealestate4s.github.io/mynews/publish/2026-12-14-cheongyak-dec-wk3.txt",
     "body_encoding": "utf-8",
     "image_theme": "white",
     "images": [
       {
         "n": 1,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/sbj-01-cover.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/dw31214-01-cover.png"
       },
       {
         "n": 2,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/sbj-02-compare.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/dw31214-02-dates.png"
       },
       {
         "n": 3,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/sbj-03-types.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/dw31214-03-types.png"
       },
       {
         "n": 4,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/sbj-04-save.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/dw31214-04-half.png"
       },
       {
         "n": 5,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/sbj-05-seoul.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/dw31214-05-week.png"
       },
       {
         "n": 6,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/sbj-06-check.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/dw31214-06-check.png"
       }
     ],
     "tags": [
-      "성북구 전세",
-      "성북구 아파트 전세",
-      "전세 재계약",
-      "계약갱신청구권",
-      "전세 갱신 만료",
-      "서울 전셋값",
-      "노원구 전세",
-      "전세 보증금",
-      "전세가격지수",
-      "동북권 전세"
+      "12월 셋째 주 청약 일정",
+      "청약일정",
+      "서초 롯데캐슬 아트팰리스",
+      "서초 청약",
+      "분양가상한제",
+      "디에이치 반포124",
+      "대신 해모로 클래시움",
+      "힐스테이트 울산역리버포레",
+      "영등 해모로 에클라임",
+      "견본주택"
     ]
   }
 }
