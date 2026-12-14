@@ -1,14 +1,28 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-14T07:15:00+09:00",
+  "updated_at": "2026-12-15T07:15:00+09:00",
   "note": "발행 후보 목록(최신이 위). 프로그램은 status가 designated·pending 인 항목 중 로컬 posted.log에 없는 것만 처리하고, 처리 후 slug를 posted.log에 기록한다. title.txt는 designated 항목의 제목 3줄 사본이다. status 어휘: designated=오늘 발행할 글, pending=아직 발행하지 않은 밀린 글, posted=발행 완료(재발행 금지), dropped=발행하지 않기로 결정한 글(dropped_reason 참고). 당일 manifest(job_id)로 발행한 글은 fetch_queue가 slug로 조회해 걸러내지 못하므로, 다음 날 designated를 내릴 때 pending이 아니라 posted로 내린다.",
   "items": [
+    {
+      "slug": "2026-12-15-mokdong8-sinwol-daewoo",
+      "report_no": 160,
+      "date": "2026-12-15",
+      "keyword": "목동8단지 재건축 · 12/12 총회 대우건설 확정(재적 1,337·참석 1,126·찬성 1,054) · 1,352→1,881가구 49층 · 3.3㎡당 954만 · 신월시영 3,155가구 대우 · 천호8구역 520가구 두산",
+      "status": "designated",
+      "titles": [
+        "목동8단지 재건축 대우건설 확정, 찬성 1,054표",
+        "목동8단지 재건축, 분담금 6년 유예 계약까지 갈까?",
+        "목동8단지·신월시영·천호8 시공사 선정 결과 총정리"
+      ],
+      "job_id": "2026-12-15-mokdong8-sinwol-daewoo-01",
+      "body_url": "https://mkrealestate4s.github.io/mynews/publish/2026-12-15-mokdong8-sinwol-daewoo.txt"
+    },
     {
       "slug": "2026-12-14-cheongyak-dec-wk3",
       "report_no": 159,
       "date": "2026-12-14",
       "keyword": "12월 셋째 주 청약 일정 · 전국 8곳 1,821가구(전주 9,666) · 수도권 91.8% · 서초 롯데캐슬 아트팰리스 146가구 14일 특공·15일 1순위·23일 발표 · 3.3㎡당 5,029만(서초구 평균 9,616만의 52.3%) · 반포124 공고 17일 예정",
-      "status": "designated",
+      "status": "posted",
       "titles": [
         "12월 셋째 주 청약 일정, 서울은 서초 한 곳뿐",
         "서초 롯데캐슬 아트팰리스, 시세 반값이면 넣어도 될까?",

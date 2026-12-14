@@ -1,57 +1,57 @@
 {
   "schema": 1,
-  "job_id": "2026-12-14-cheongyak-dec-wk3-01",
+  "job_id": "2026-12-15-mokdong8-sinwol-daewoo-01",
   "status": "ready",
   "mode": "draft",
-  "requested_at": "2026-12-14T07:15:00+09:00",
+  "requested_at": "2026-12-15T07:15:00+09:00",
   "post": {
-    "report_no": 159,
-    "slug": "2026-12-14-cheongyak-dec-wk3",
-    "title": "12월 셋째 주 청약 일정, 서울은 서초 한 곳뿐",
+    "report_no": 160,
+    "slug": "2026-12-15-mokdong8-sinwol-daewoo",
+    "title": "목동8단지 재건축 대우건설 확정, 찬성 1,054표",
     "title_alts": [
-      "서초 롯데캐슬 아트팰리스, 시세 반값이면 넣어도 될까?",
-      "12월 셋째 주 청약 일정·자격·잔금 계산 총정리"
+      "목동8단지 재건축, 분담금 6년 유예 계약까지 갈까?",
+      "목동8단지·신월시영·천호8 시공사 선정 결과 총정리"
     ],
-    "body_url": "https://mkrealestate4s.github.io/mynews/publish/2026-12-14-cheongyak-dec-wk3.txt",
+    "body_url": "https://mkrealestate4s.github.io/mynews/publish/2026-12-15-mokdong8-sinwol-daewoo.txt",
     "body_encoding": "utf-8",
     "image_theme": "white",
     "images": [
       {
         "n": 1,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/dw31214-01-cover.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/mk81215-01-cover.png"
       },
       {
         "n": 2,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/dw31214-02-dates.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/mk81215-02-vote.png"
       },
       {
         "n": 3,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/dw31214-03-types.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/mk81215-03-homes.png"
       },
       {
         "n": 4,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/dw31214-04-half.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/mk81215-04-cost.png"
       },
       {
         "n": 5,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/dw31214-05-week.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/mk81215-05-next.png"
       },
       {
         "n": 6,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/dw31214-06-check.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/mk81215-06-check.png"
       }
     ],
     "tags": [
-      "12월 셋째 주 청약 일정",
-      "청약일정",
-      "서초 롯데캐슬 아트팰리스",
-      "서초 청약",
-      "분양가상한제",
-      "디에이치 반포124",
-      "대신 해모로 클래시움",
-      "힐스테이트 울산역리버포레",
-      "영등 해모로 에클라임",
-      "견본주택"
+      "목동8단지 재건축",
+      "목동8단지",
+      "대우건설",
+      "써밋 디아보",
+      "신월시영 재건축",
+      "천호8구역",
+      "두산건설",
+      "목동 재건축",
+      "양천구 재건축",
+      "시공사 선정 총회"
     ]
   }
 }
