@@ -1,57 +1,57 @@
 {
   "schema": 1,
-  "job_id": "2026-12-15-mokdong8-sinwol-daewoo-01",
+  "job_id": "2026-12-16-gongsi-2027-standard-01",
   "status": "ready",
   "mode": "draft",
-  "requested_at": "2026-12-15T07:15:00+09:00",
+  "requested_at": "2026-12-16T07:15:00+09:00",
   "post": {
-    "report_no": 160,
-    "slug": "2026-12-15-mokdong8-sinwol-daewoo",
-    "title": "목동8단지 재건축 대우건설 확정, 찬성 1,054표",
+    "report_no": 161,
+    "slug": "2026-12-16-gongsi-2027-standard",
+    "title": "2027 공시가격 열람 시작, 서울 단독주택 5.45% 올라",
     "title_alts": [
-      "목동8단지 재건축, 분담금 6년 유예 계약까지 갈까?",
-      "목동8단지·신월시영·천호8 시공사 선정 결과 총정리"
+      "2027 공시가격, 우리 집은 얼마나 올랐을까?",
+      "2027 공시가격 열람·의견제출 방법 총정리"
     ],
-    "body_url": "https://mkrealestate4s.github.io/mynews/publish/2026-12-15-mokdong8-sinwol-daewoo.txt",
+    "body_url": "https://mkrealestate4s.github.io/mynews/publish/2026-12-16-gongsi-2027-standard.txt",
     "body_encoding": "utf-8",
     "image_theme": "white",
     "images": [
       {
         "n": 1,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/mk81215-01-cover.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/gsp1216-01-cover.png"
       },
       {
         "n": 2,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/mk81215-02-vote.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/gsp1216-02-rise.png"
       },
       {
         "n": 3,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/mk81215-03-homes.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/gsp1216-03-region.png"
       },
       {
         "n": 4,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/mk81215-04-cost.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/gsp1216-04-date.png"
       },
       {
         "n": 5,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/mk81215-05-next.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/gsp1216-05-example.png"
       },
       {
         "n": 6,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/mk81215-06-check.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/gsp1216-06-check.png"
       }
     ],
     "tags": [
-      "목동8단지 재건축",
-      "목동8단지",
-      "대우건설",
-      "써밋 디아보",
-      "신월시영 재건축",
-      "천호8구역",
-      "두산건설",
-      "목동 재건축",
-      "양천구 재건축",
-      "시공사 선정 총회"
+      "2027 공시가격",
+      "공시가격 열람",
+      "표준주택 공시가격",
+      "표준지 공시지가",
+      "단독주택 공시가격",
+      "공시가격알리미",
+      "공시가격 이의신청",
+      "보유세",
+      "재산세",
+      "시세반영률"
     ]
   }
 }

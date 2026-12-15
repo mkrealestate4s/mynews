@@ -1,14 +1,28 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-15T07:15:00+09:00",
+  "updated_at": "2026-12-16T07:15:00+09:00",
   "note": "발행 후보 목록(최신이 위). 프로그램은 status가 designated·pending 인 항목 중 로컬 posted.log에 없는 것만 처리하고, 처리 후 slug를 posted.log에 기록한다. title.txt는 designated 항목의 제목 3줄 사본이다. status 어휘: designated=오늘 발행할 글, pending=아직 발행하지 않은 밀린 글, posted=발행 완료(재발행 금지), dropped=발행하지 않기로 결정한 글(dropped_reason 참고). 당일 manifest(job_id)로 발행한 글은 fetch_queue가 slug로 조회해 걸러내지 못하므로, 다음 날 designated를 내릴 때 pending이 아니라 posted로 내린다.",
   "items": [
+    {
+      "slug": "2026-12-16-gongsi-2027-standard",
+      "report_no": 161,
+      "date": "2026-12-16",
+      "keyword": "2027 공시가격 · 표준주택 2.83%·표준지 3.64%(안) · 서울 단독 5.45%·토지 5.37% · 시세반영률 동결(53.6·65.5) · 열람 12/16~1/4 · 공시 1/22",
+      "status": "designated",
+      "titles": [
+        "2027 공시가격 열람 시작, 서울 단독주택 5.45% 올라",
+        "2027 공시가격, 우리 집은 얼마나 올랐을까?",
+        "2027 공시가격 열람·의견제출 방법 총정리"
+      ],
+      "job_id": "2026-12-16-gongsi-2027-standard-01",
+      "body_url": "https://mkrealestate4s.github.io/mynews/publish/2026-12-16-gongsi-2027-standard.txt"
+    },
     {
       "slug": "2026-12-15-mokdong8-sinwol-daewoo",
       "report_no": 160,
       "date": "2026-12-15",
       "keyword": "목동8단지 재건축 · 12/12 총회 대우건설 확정(재적 1,337·참석 1,126·찬성 1,054) · 1,352→1,881가구 49층 · 3.3㎡당 954만 · 신월시영 3,155가구 대우 · 천호8구역 520가구 두산",
-      "status": "designated",
+      "status": "posted",
       "titles": [
         "목동8단지 재건축 대우건설 확정, 찬성 1,054표",
         "목동8단지 재건축, 분담금 6년 유예 계약까지 갈까?",
