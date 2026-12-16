@@ -1,7 +1,8 @@
 # -*- coding: utf-8 -*-
-"""2026-12-17 #162 서초 롯데캐슬 아트팰리스 청약 결과. 수치는 gen162.py 와 같다. AI 표지는 할당량 소진으로 생략."""
+"""2026-12-17 #162 서초 롯데캐슬 아트팰리스 청약 결과. 수치는 gen162.py 와 같다. AI 표지는 사용자가 다른 도구로 만든 그림을 넣었다."""
 import pathlib
 import make_cards as base
+import ai_cover
 
 BASE = pathlib.Path(__file__).parent
 TOTAL = "06"
@@ -83,10 +84,10 @@ def checks(items, fs=25):
 
 cards = {}
 
-cards["01-cover"] = top("01") + """
+cards["01-cover"] = ai_cover.cover_art_html("2026-12-17-seocho-artpalace-result") + top("01") + """
 <div class="mid" style="justify-content:center">
   <div style="font-size:33px;color:var(--mute);font-weight:500">12월 15일 1순위 · 청약홈 집계</div>
-  <h1 class="serif gtx" style="font-size:84px;margin:18px 0 34px;line-height:1.2">서초 롯데캐슬<br>아트팰리스<br>1순위 마감</h1>
+  <h1 class="serif gtx" style="font-size:72px;margin:14px 0 28px;line-height:1.2">서초 롯데캐슬<br>아트팰리스 1순위 마감</h1>
   <div style="font-size:38px;color:var(--ink);font-weight:700;line-height:1.55">
     평균 <span class="gtx" style="white-space:nowrap">24.5대 1</span>, 46㎡는 <span style="white-space:nowrap">64.1대 1</span><br>
     <span style="white-space:nowrap">당첨자 발표 12월 23일</span></div>
@@ -140,7 +141,7 @@ cards["06-check"] = top("06") + """
   <div class="note" style="margin-top:22px">※ 정보 제공 목적이며 투자 권유가 아닙니다.</div>
 </div>""" + foot()
 
-base.render(SLUG, cards, extra_css=COLCSS, themes=["report", "white", "editorial"],
+base.render(SLUG, cards, extra_css=COLCSS + ai_cover.COVER_ART_CSS, themes=["report", "white", "editorial"],
             eyebrow="2026 · 12월 부동산 키워드 리포트")
 
 insta = {}
