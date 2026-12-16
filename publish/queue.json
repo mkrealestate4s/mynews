@@ -1,14 +1,28 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-16T07:15:00+09:00",
+  "updated_at": "2026-12-17T07:30:00+09:00",
   "note": "발행 후보 목록(최신이 위). 프로그램은 status가 designated·pending 인 항목 중 로컬 posted.log에 없는 것만 처리하고, 처리 후 slug를 posted.log에 기록한다. title.txt는 designated 항목의 제목 3줄 사본이다. status 어휘: designated=오늘 발행할 글, pending=아직 발행하지 않은 밀린 글, posted=발행 완료(재발행 금지), dropped=발행하지 않기로 결정한 글(dropped_reason 참고). 당일 manifest(job_id)로 발행한 글은 fetch_queue가 slug로 조회해 걸러내지 못하므로, 다음 날 designated를 내릴 때 pending이 아니라 posted로 내린다.",
   "items": [
+    {
+      "slug": "2026-12-17-seocho-artpalace-result",
+      "report_no": 162,
+      "date": "2026-12-17",
+      "keyword": "서초 롯데캐슬 아트팰리스 · 1순위 92가구 2,257명 24.5대 1 · 46㎡ 64.1 · 특공 54가구 2,056건 38.1 · 생애최초 210.7 · 3.3㎡당 5,029만(서초구 평균 52.3%) · 발표 12/23 · 계약 1/4~6",
+      "status": "designated",
+      "titles": [
+        "서초 롯데캐슬 아트팰리스 1순위 마감, 46㎡는 64대 1",
+        "서초 롯데캐슬 아트팰리스, 반값 분양 당첨 가능성은?",
+        "서초 롯데캐슬 아트팰리스 경쟁률·발표·계약 일정 총정리"
+      ],
+      "job_id": "2026-12-17-seocho-artpalace-result-01",
+      "body_url": "https://mkrealestate4s.github.io/mynews/publish/2026-12-17-seocho-artpalace-result.txt"
+    },
     {
       "slug": "2026-12-16-gongsi-2027-standard",
       "report_no": 161,
       "date": "2026-12-16",
       "keyword": "2027 공시가격 · 표준주택 2.83%·표준지 3.64%(안) · 서울 단독 5.45%·토지 5.37% · 시세반영률 동결(53.6·65.5) · 열람 12/16~1/4 · 공시 1/22",
-      "status": "designated",
+      "status": "posted",
       "titles": [
         "2027 공시가격 열람 시작, 서울 단독주택 5.45% 올라",
         "2027 공시가격, 우리 집은 얼마나 올랐을까?",
