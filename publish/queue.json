@@ -1,14 +1,28 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-17T07:30:00+09:00",
+  "updated_at": "2026-12-18T07:30:00+09:00",
   "note": "발행 후보 목록(최신이 위). 프로그램은 status가 designated·pending 인 항목 중 로컬 posted.log에 없는 것만 처리하고, 처리 후 slug를 posted.log에 기록한다. title.txt는 designated 항목의 제목 3줄 사본이다. status 어휘: designated=오늘 발행할 글, pending=아직 발행하지 않은 밀린 글, posted=발행 완료(재발행 금지), dropped=발행하지 않기로 결정한 글(dropped_reason 참고). 당일 manifest(job_id)로 발행한 글은 fetch_queue가 slug로 조회해 걸러내지 못하므로, 다음 날 designated를 내릴 때 pending이 아니라 posted로 내린다.",
   "items": [
+    {
+      "slug": "2026-12-18-songpa-apt-drop",
+      "report_no": 163,
+      "date": "2026-12-18",
+      "keyword": "송파 아파트값 · 송파 −0.76%(전주 −0.58) · 서울 −0.10%(전주 −0.05, 3주째, 3년8개월 최대) · 강남 −0.45 · 서초 −0.27 · 하락 구 10곳 · 잠실엘스 84㎡ 37→31억 · 압구정 현대 84㎡ 66→52.6억 · 한보미도 191㎡ 72→58억 · 노원 +0.09 · 전세 +0.06% 97주",
+      "status": "designated",
+      "titles": [
+        "송파 아파트값 0.76% 하락, 서울 낙폭 두 배로 커졌다",
+        "송파 아파트값 떨어졌다는데, 잠실엘스는 실제 얼마에 팔렸나?",
+        "송파 아파트값·강남3구 하락률·실거래가 총정리"
+      ],
+      "job_id": "2026-12-18-songpa-apt-drop-01",
+      "body_url": "https://mkrealestate4s.github.io/mynews/publish/2026-12-18-songpa-apt-drop.txt"
+    },
     {
       "slug": "2026-12-17-seocho-artpalace-result",
       "report_no": 162,
       "date": "2026-12-17",
       "keyword": "서초 롯데캐슬 아트팰리스 · 1순위 92가구 2,257명 24.5대 1 · 46㎡ 64.1 · 특공 54가구 2,056건 38.1 · 생애최초 210.7 · 3.3㎡당 5,029만(서초구 평균 52.3%) · 발표 12/23 · 계약 1/4~6",
-      "status": "designated",
+      "status": "posted",
       "titles": [
         "서초 롯데캐슬 아트팰리스 1순위 마감, 46㎡는 64대 1",
         "서초 롯데캐슬 아트팰리스, 반값 분양 당첨 가능성은?",
