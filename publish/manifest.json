@@ -1,57 +1,57 @@
 {
   "schema": 1,
-  "job_id": "2026-12-18-songpa-apt-drop-01",
+  "job_id": "2026-12-19-toheo-extension-6m-01",
   "status": "ready",
   "mode": "draft",
-  "requested_at": "2026-12-18T07:30:00+09:00",
+  "requested_at": "2026-12-19T07:20:00+09:00",
   "post": {
-    "report_no": 163,
-    "slug": "2026-12-18-songpa-apt-drop",
-    "title": "송파 아파트값 0.76% 하락, 서울 낙폭 두 배로 커졌다",
+    "report_no": 164,
+    "slug": "2026-12-19-toheo-extension-6m",
+    "title": "토지거래허가구역 연장 확정, 내년 6월 말까지",
     "title_alts": [
-      "송파 아파트값 떨어졌다는데, 잠실엘스는 실제 얼마에 팔렸나?",
-      "송파 아파트값·강남3구 하락률·실거래가 총정리"
+      "토지거래허가구역 연장, 우리 동네도 묶였을까?",
+      "토지거래허가구역 연장·범위·실거주 유예 총정리"
     ],
-    "body_url": "https://mkrealestate4s.github.io/mynews/publish/2026-12-18-songpa-apt-drop.txt",
+    "body_url": "https://mkrealestate4s.github.io/mynews/publish/2026-12-19-toheo-extension-6m.txt",
     "body_encoding": "utf-8",
     "image_theme": "white",
     "images": [
       {
         "n": 1,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/sp1218-01-cover.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/th1219-01-cover.png"
       },
       {
         "n": 2,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/sp1218-02-gu.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/th1219-02-dates.png"
       },
       {
         "n": 3,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/sp1218-03-deals.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/th1219-03-area.png"
       },
       {
         "n": 4,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/sp1218-04-index.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/th1219-04-permit.png"
       },
       {
         "n": 5,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/sp1218-05-outer.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/th1219-05-price.png"
       },
       {
         "n": 6,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/sp1218-06-check.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/th1219-06-check.png"
       }
     ],
     "tags": [
-      "송파 아파트값",
-      "송파 집값",
-      "잠실엘스",
-      "서울 아파트값 하락",
-      "강남3구 집값",
-      "압구정 현대",
-      "한보미도맨션",
-      "부동산원 주간 동향",
-      "서울 전세",
-      "노원 아파트"
+      "토지거래허가구역 연장",
+      "토허구역",
+      "토지거래허가구역",
+      "서울 토허구역",
+      "경기 토허구역",
+      "실거주 의무",
+      "갭투자",
+      "규제지역 유지",
+      "투기과열지구",
+      "조정대상지역"
     ]
   }
 }
