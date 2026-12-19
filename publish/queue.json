@@ -1,14 +1,28 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-19T07:20:00+09:00",
+  "updated_at": "2026-12-20T07:20:00+09:00",
   "note": "발행 후보 목록(최신이 위). 프로그램은 status가 designated·pending 인 항목 중 로컬 posted.log에 없는 것만 처리하고, 처리 후 slug를 posted.log에 기록한다. title.txt는 designated 항목의 제목 3줄 사본이다. status 어휘: designated=오늘 발행할 글, pending=아직 발행하지 않은 밀린 글, posted=발행 완료(재발행 금지), dropped=발행하지 않기로 결정한 글(dropped_reason 참고). 당일 manifest(job_id)로 발행한 글은 fetch_queue가 slug로 조회해 걸러내지 못하므로, 다음 날 designated를 내릴 때 pending이 아니라 posted로 내린다.",
   "items": [
+    {
+      "slug": "2026-12-20-seoul-jeonse-listings",
+      "report_no": 165,
+      "date": "2026-12-20",
+      "keyword": "서울 전세 · 아파트 전세 매물 2만2,923건(12/15 아실) 2년 전보다 약 30% 감소 · 11월 −17.2% · 포레온 84㎡ 9억→16억5,000만 · 올해 누적 9.78% vs 작년 3.21% · 갱신 46.5% · 금천 전세가율 64.5%",
+      "status": "designated",
+      "titles": [
+        "서울 전세 매물 30% 줄었다, 신축 전셋값은 고공행진",
+        "서울 전세, 지금 구할까 갱신할까?",
+        "서울 전세 매물·전셋값·갱신권 총정리"
+      ],
+      "job_id": "2026-12-20-seoul-jeonse-listings-01",
+      "body_url": "https://mkrealestate4s.github.io/mynews/publish/2026-12-20-seoul-jeonse-listings.txt"
+    },
     {
       "slug": "2026-12-19-toheo-extension-6m",
       "report_no": 164,
       "date": "2026-12-19",
       "keyword": "토지거래허가구역 연장 · 서울 25개 구 + 경기 12곳 2027-01-01~06-30 6개월 연장 · 투기과열·조정대상 유지 · 12/17 심의 12/18 발표 · 동탄·기흥·구리 2027년 말까지 · 용산정비창 1년 · 허가 신청 4월 8,886 → 10월 3,947 · 서울 거래 −61.2% · 송파 −0.76 · 서울 −0.10",
-      "status": "designated",
+      "status": "posted",
       "titles": [
         "토지거래허가구역 연장 확정, 내년 6월 말까지",
         "토지거래허가구역 연장, 우리 동네도 묶였을까?",

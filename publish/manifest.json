@@ -1,57 +1,57 @@
 {
   "schema": 1,
-  "job_id": "2026-12-19-toheo-extension-6m-01",
+  "job_id": "2026-12-20-seoul-jeonse-listings-01",
   "status": "ready",
   "mode": "draft",
-  "requested_at": "2026-12-19T07:20:00+09:00",
+  "requested_at": "2026-12-20T07:20:00+09:00",
   "post": {
-    "report_no": 164,
-    "slug": "2026-12-19-toheo-extension-6m",
-    "title": "토지거래허가구역 연장 확정, 내년 6월 말까지",
+    "report_no": 165,
+    "slug": "2026-12-20-seoul-jeonse-listings",
+    "title": "서울 전세 매물 30% 줄었다, 신축 전셋값은 고공행진",
     "title_alts": [
-      "토지거래허가구역 연장, 우리 동네도 묶였을까?",
-      "토지거래허가구역 연장·범위·실거주 유예 총정리"
+      "서울 전세, 지금 구할까 갱신할까?",
+      "서울 전세 매물·전셋값·갱신권 총정리"
     ],
-    "body_url": "https://mkrealestate4s.github.io/mynews/publish/2026-12-19-toheo-extension-6m.txt",
+    "body_url": "https://mkrealestate4s.github.io/mynews/publish/2026-12-20-seoul-jeonse-listings.txt",
     "body_encoding": "utf-8",
     "image_theme": "white",
     "images": [
       {
         "n": 1,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/th1219-01-cover.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/js1220-01-cover.png"
       },
       {
         "n": 2,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/th1219-02-dates.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/js1220-02-listings.png"
       },
       {
         "n": 3,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/th1219-03-area.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/js1220-03-forest.png"
       },
       {
         "n": 4,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/th1219-04-permit.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/js1220-04-rate.png"
       },
       {
         "n": 5,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/th1219-05-price.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/js1220-05-renew.png"
       },
       {
         "n": 6,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/th1219-06-check.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/js1220-06-check.png"
       }
     ],
     "tags": [
-      "토지거래허가구역 연장",
-      "토허구역",
-      "토지거래허가구역",
-      "서울 토허구역",
-      "경기 토허구역",
-      "실거주 의무",
-      "갭투자",
-      "규제지역 유지",
-      "투기과열지구",
-      "조정대상지역"
+      "서울 전세",
+      "서울 전세 매물",
+      "전셋값",
+      "전세 매물 감소",
+      "올림픽파크 포레온",
+      "포레온 전세",
+      "전세 갱신",
+      "계약갱신청구권",
+      "금천구 전세",
+      "전월세 대책"
     ]
   }
 }
