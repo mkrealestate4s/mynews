@@ -1,14 +1,28 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-22T07:15:00+09:00",
+  "updated_at": "2026-12-23T07:15:00+09:00",
   "note": "발행 후보 목록(최신이 위). 프로그램은 status가 designated·pending 인 항목 중 로컬 posted.log에 없는 것만 처리하고, 처리 후 slug를 posted.log에 기록한다. title.txt는 designated 항목의 제목 3줄 사본이다. status 어휘: designated=오늘 발행할 글, pending=아직 발행하지 않은 밀린 글, posted=발행 완료(재발행 금지), dropped=발행하지 않기로 결정한 글(dropped_reason 참고). 당일 manifest(job_id)로 발행한 글은 fetch_queue가 slug로 조회해 걸러내지 못하므로, 다음 날 designated를 내릴 때 pending이 아니라 posted로 내린다.",
   "items": [
+    {
+      "slug": "2026-12-23-youth-beotimmok-39",
+      "report_no": 168,
+      "date": "2026-12-23",
+      "keyword": "청년 버팀목 전세대출 · 12/22 2027 경제정책방향 3대 민생 프로젝트 · 청년 버팀목 전세·청년 보증부 월세 나이 상한 만34→39세 · 버팀목 대상 보증금 수도권 3억→4억, 지방 2억→3억 · 한도 현행 유지 · 시행일 미정 · 1/1 1주택자 보증비율 수도권 80→70%, 그 외 90→80% · 공실 공공임대 5만7,000가구 소득·자산 기준 한시 미적용",
+      "status": "designated",
+      "titles": [
+        "청년 버팀목 전세대출 39세까지, 수도권 전셋집 4억",
+        "청년 버팀목 전세대출 37살인데, 지금 신청해도 될까?",
+        "청년 버팀목 전세대출 나이·보증금·시행일 총정리"
+      ],
+      "job_id": "2026-12-23-youth-beotimmok-39-01",
+      "body_url": "https://mkrealestate4s.github.io/mynews/publish/2026-12-23-youth-beotimmok-39.txt"
+    },
     {
       "slug": "2026-12-22-hanan12-gs",
       "report_no": 167,
       "date": "2026-12-22",
       "keyword": "하안주공12단지 · 12/20 토지등소유자 전체회의 GS건설 시공자 선정(하나자산신탁) · 공사비 1조3,781억(앞선 보도 1조2,622억, +9.2%) · 지하4~지상49층 13개 동 3,101가구(앞선 보도 3,354) · 2차 입찰 예정가 3.3㎡당 790만 · 하안주공 세 번째(5단지 한화·6·7단지 IPARK현산) · GS 올해 정비 11조1,688억",
-      "status": "designated",
+      "status": "posted",
       "titles": [
         "하안주공12단지 재건축, 시공사 GS건설 1조3,781억",
         "하안주공12단지 GS건설, 옆 단지보다 왜 비쌀까?",
