@@ -1,57 +1,57 @@
 {
   "schema": 1,
-  "job_id": "2026-12-23-youth-beotimmok-39-01",
+  "job_id": "2026-12-24-banpo124-cash-01",
   "status": "ready",
   "mode": "draft",
-  "requested_at": "2026-12-23T07:15:00+09:00",
+  "requested_at": "2026-12-24T07:15:00+09:00",
   "post": {
-    "report_no": 168,
-    "slug": "2026-12-23-youth-beotimmok-39",
-    "title": "청년 버팀목 전세대출 39세까지, 수도권 전셋집 4억",
+    "report_no": 169,
+    "slug": "2026-12-24-banpo124-cash",
+    "title": "디에이치 반포124 84㎡ 33억, 대출은 2억뿐",
     "title_alts": [
-      "청년 버팀목 전세대출 37살인데, 지금 신청해도 될까?",
-      "청년 버팀목 전세대출 나이·보증금·시행일 총정리"
+      "디에이치 반포124 당첨되면 현금 31억, 넣어도 될까?",
+      "디에이치 반포124 분양가·자금·청약 일정 총정리"
     ],
-    "body_url": "https://mkrealestate4s.github.io/mynews/publish/2026-12-23-youth-beotimmok-39.txt",
+    "body_url": "https://mkrealestate4s.github.io/mynews/publish/2026-12-24-banpo124-cash.txt",
     "body_encoding": "utf-8",
     "image_theme": "white",
     "images": [
       {
         "n": 1,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/yb39-01-cover.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/bp24-01-cover.png"
       },
       {
         "n": 2,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/yb39-02-age.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/bp24-02-compare.png"
       },
       {
         "n": 3,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/yb39-03-deposit.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/bp24-03-cash.png"
       },
       {
         "n": 4,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/yb39-04-guarantee.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/bp24-04-when.png"
       },
       {
         "n": 5,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/yb39-05-when.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/bp24-05-supply.png"
       },
       {
         "n": 6,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/yb39-06-check.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/bp24-06-check.png"
       }
     ],
     "tags": [
-      "청년 버팀목 전세대출",
-      "버팀목 전세대출",
-      "청년 전세대출",
-      "청년 월세대출",
-      "전세대출 39세",
-      "2027 경제정책방향",
-      "전세대출 보증비율",
-      "주택도시기금",
-      "청년 주거지원",
-      "공공임대"
+      "디에이치 반포124",
+      "반포124 분양가",
+      "반포124 청약",
+      "반포 로또 청약",
+      "래미안 원베일리",
+      "분양가상한제",
+      "서초구 청약",
+      "주담대 2억",
+      "세입자 파이낸싱",
+      "청약 일정"
     ]
   }
 }
