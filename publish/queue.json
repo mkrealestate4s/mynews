@@ -1,14 +1,28 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-24T07:15:00+09:00",
+  "updated_at": "2026-12-25T07:15:00+09:00",
   "note": "발행 후보 목록(최신이 위). 프로그램은 status가 designated·pending 인 항목 중 로컬 posted.log에 없는 것만 처리하고, 처리 후 slug를 posted.log에 기록한다. title.txt는 designated 항목의 제목 3줄 사본이다. status 어휘: designated=오늘 발행할 글, pending=아직 발행하지 않은 밀린 글, posted=발행 완료(재발행 금지), dropped=발행하지 않기로 결정한 글(dropped_reason 참고). 당일 manifest(job_id)로 발행한 글은 fetch_queue가 slug로 조회해 걸러내지 못하므로, 다음 날 designated를 내릴 때 pending이 아니라 posted로 내린다.",
   "items": [
+    {
+      "slug": "2026-12-25-universal-rental",
+      "report_no": 170,
+      "date": "2026-12-25",
+      "keyword": "보편형 공공임대 · 소득 기준 중위 200%(통합공공임대 150%) · 맞벌이 신혼부부(혼인 7년) 월 1,026만원 · 자산 5억1,000만 · 임대료 시세 80~90%(자녀 −5%p) · 기본 8년+자녀 1명당 4년 최장 20년 · 빈 공공임대 5만7,000(수도권 2만1,000) 기준 한시 면제 · 12/22 경제정책방향, 시행령 개정 전이라 신청 아직",
+      "status": "designated",
+      "titles": [
+        "보편형 공공임대 월 1,026만원도 입주, 신청은 아직",
+        "보편형 공공임대 맞벌이 신혼부부도 된다는데, 지금 넣어도 될까?",
+        "보편형 공공임대 소득·자산·임대료·거주 기간 총정리"
+      ],
+      "job_id": "2026-12-25-universal-rental-01",
+      "body_url": "https://mkrealestate4s.github.io/mynews/publish/2026-12-25-universal-rental.txt"
+    },
     {
       "slug": "2026-12-24-banpo124-cash",
       "report_no": 169,
       "date": "2026-12-24",
       "keyword": "디에이치 반포124 · 분양가 3.3㎡당 9,768만(12/4 확정, 종전 최고 트리니원 8,484만) · 84㎡ 최고 34억7,710만(12/24 모집공고) vs 원베일리 84㎡ 실거래 70억(2025-03)·72억(2025-06) · 25억 초과 주담대 2억 → 자기 돈 32억7,710만 · 12/24 모집공고·특공 1/4·1순위 1/5·발표 1/13 · 1,801가구(특공 930·일반 871) · 대부업체 연 7%·세입자 파이낸싱 주의",
-      "status": "designated",
+      "status": "posted",
       "titles": [
         "디에이치 반포124 84㎡ 34억, 대출은 2억뿐",
         "디에이치 반포124 당첨되면 현금 32억, 넣어도 될까?",
