@@ -87,11 +87,11 @@ ART = (BASE / "art/2026-12-24-banpo124-cash-cover.jpg").exists()
 
 cards["01-cover"] = (ai_cover.cover_art_html("2026-12-24-banpo124-cash") if ART else "") + top("01") + """
 <div class="mid" style="justify-content:center">
-  <div style="font-size:33px;color:var(--mute);font-weight:500">서초구 반포동 · 분양가 확정 · 공고 대기</div>
+  <div style="font-size:33px;color:var(--mute);font-weight:500">서초구 반포동 · 12월 24일 모집공고</div>
   <h1 class="serif gtx" style="font-size:72px;margin:14px 0 28px;line-height:1.2">디에이치 반포124<br>대출은 2억뿐</h1>
   <div style="font-size:38px;color:var(--ink);font-weight:700;line-height:1.55">
-    <span style="white-space:nowrap">84㎡ 약 33억2,000만원</span><br>
-    <span style="white-space:nowrap">자기 돈 31억 넘게 필요</span></div>
+    <span style="white-space:nowrap">84㎡ 최고 34억7,710만원</span><br>
+    <span style="white-space:nowrap">자기 돈 32억 넘게 필요</span></div>
   <div style="font-size:28px;color:var(--mute);margin-top:30px">비교 · 자금 · 일정 · 물량 · 체크</div>
 </div>""" + foot()
 
@@ -99,7 +99,7 @@ cards["02-compare"] = top("02") + """
 <div class="mid">
   <h1 class="serif" style="font-size:46px;margin-bottom:4px">84㎡ 분양가, 원베일리의 절반</h1>
   <div style="font-size:27px;color:var(--mute);margin-bottom:18px">전용 84㎡ 가격 (원)</div>
-""" + hb("원베일리 실거래 · 2025년 6월", "72억", 100, inside=True) + hb("원베일리 실거래 · 2025년 3월", "70억", 97.2, inside=True) + hb("반포124 분양가 · 추산", "33억2,000만", 46.1, hi=True) + """
+""" + hb("원베일리 실거래 · 2025년 6월", "72억", 100, inside=True) + hb("원베일리 실거래 · 2025년 3월", "70억", 97.2, inside=True) + hb("반포124 분양가 · 공고 최고가", "34억7,710만", 48.3, hi=True) + """
   <div class="duo">
     <div class="box"><div class="dl">3.3㎡당 분양가</div><div class="dv gtx">9,768만</div><div class="ds">종전 최고 트리니원 8,484만</div></div>
   </div>
@@ -108,11 +108,11 @@ cards["02-compare"] = top("02") + """
 
 cards["03-cash"] = top("03") + """
 <div class="mid" style="justify-content:center">
-  <h1 class="serif" style="font-size:48px;margin-bottom:20px">대출 2억이면, 자기 돈 31억</h1>
+  <h1 class="serif" style="font-size:48px;margin-bottom:20px">대출 2억이면, 자기 돈 32억</h1>
   <div style="font-size:30px;color:var(--mute)">84㎡ 당첨 시 자기 돈</div>
-  <div class="bignum gtx" style="font-size:130px">31.2억</div>
+  <div class="bignum gtx" style="font-size:130px">32.8억</div>
   <div class="duo">
-    <div class="box"><div class="dl">분양가</div><div class="dv">33.2억</div><div class="ds">옵션 · 세금 제외</div></div>
+    <div class="box"><div class="dl">분양가</div><div class="dv">34.8억</div><div class="ds">공고 최고가 · 세금 제외</div></div>
     <div class="box"><div class="dl">주담대 상한</div><div class="dv gtx">2억</div><div class="ds">시가 25억 초과 주택</div></div>
   </div>
   <div class="note" style="margin-top:18px">※ 10·15 대책 기준 예시 · 실제 한도는 은행 심사</div>
@@ -120,14 +120,14 @@ cards["03-cash"] = top("03") + """
 
 cards["04-when"] = top("04") + """
 <div class="mid">
-  <h1 class="serif" style="font-size:46px;margin-bottom:12px">모집공고 또 연기, 청약은 1월</h1>
+  <h1 class="serif" style="font-size:46px;margin-bottom:12px">모집공고 나왔다, 특공 1월 4일</h1>
   <div class="tl">""" + tlrows([
-    ("12월 4일", "분양가 확정", "3.3㎡당 9,768만원"),
-    ("12월 18일", "공고 또 연기", "서류 보완 · 17일 공고 무산"),
-    ("24일 이후", "모집공고 전망", "업계 관측 · 확정 아님"),
-    ("1월", "특별공급 · 1순위", "연내 청약은 어려울 전망"),
+    ("1월 4일", "특별공급", "인터넷 접수"),
+    ("1월 5일", "1순위", "해당지역 · 기타지역은 6일"),
+    ("1월 13일", "당첨자 발표", "2순위 접수는 7일"),
+    ("1월 30일", "계약 시작", "2월 13일까지"),
 ], pad=16) + """</div>
-  <div class="note" style="margin-top:14px">※ SBS Biz · 딜사이트(12/18) 보도 · 청약홈 공고로 확인</div>
+  <div class="note" style="margin-top:14px">※ 청약홈 입주자모집공고(12/24) 기준</div>
 </div>""" + foot()
 
 cards["05-supply"] = top("05") + """
@@ -138,7 +138,7 @@ cards["05-supply"] = top("05") + """
   <div class="duo">
     <div class="box"><div class="dl">장애인 기관추천</div><div class="dv gtx">12세대</div><div class="ds">서울시 안내 기준</div></div>
   </div>
-  <div class="note" style="margin-top:14px">※ 보도 기준 · 최종 물량은 모집공고로 확인</div>
+  <div class="note" style="margin-top:14px">※ 청약홈 모집공고(12/24) 기준</div>
 </div>""" + foot()
 
 cards["06-check"] = top("06") + """
@@ -146,8 +146,8 @@ cards["06-check"] = top("06") + """
   <h1 class="serif" style="font-size:46px;margin-bottom:24px">반포124 청약 전 볼 3가지</h1>
   <div class="flow" style="gap:18px">
 """ + checks([
-    ("공고일", "24일은 전망 · 공고일이 자격 · 가점 기준일"),
-    ("자기 돈", "84㎡는 대출 2억 빼도 31억 넘게 · 세금 별도"),
+    ("접수일", "특공 1월 4일 · 1순위 1월 5일(기타지역 6일)"),
+    ("자기 돈", "84㎡는 대출 2억 빼도 32억 넘게 · 세금 별도"),
     ("실거주 의무 · 전매 제한", "세입자 파이낸싱 생각하면 공고문부터"),
 ]) + """
   </div>
