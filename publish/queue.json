@@ -1,14 +1,28 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-25T07:15:00+09:00",
+  "updated_at": "2026-12-26T07:15:00+09:00",
   "note": "발행 후보 목록(최신이 위). 프로그램은 status가 designated·pending 인 항목 중 로컬 posted.log에 없는 것만 처리하고, 처리 후 slug를 posted.log에 기록한다. title.txt는 designated 항목의 제목 3줄 사본이다. status 어휘: designated=오늘 발행할 글, pending=아직 발행하지 않은 밀린 글, posted=발행 완료(재발행 금지), dropped=발행하지 않기로 결정한 글(dropped_reason 참고). 당일 manifest(job_id)로 발행한 글은 fetch_queue가 slug로 조회해 걸러내지 못하므로, 다음 날 designated를 내릴 때 pending이 아니라 posted로 내린다.",
   "items": [
+    {
+      "slug": "2026-12-26-jamsil-jangmi",
+      "report_no": 171,
+      "date": "2026-12-26",
+      "keyword": "잠실 장미 · 12/21 현설 4개사(현대·롯데·포스코이앤씨·제일, 삼성·GS 불참) · 입찰 마감 2027-02-19 · 보증금 1,000억 · 공동도급 불가 · 총회 4월 목표 · 3,522→5,129가구 49층 · 공사비 3조4,478억(조합 추산) · 송파 주간 −0.50→−0.57→−0.58→−0.76→−0.73 · 서울 −0.11 4주째",
+      "status": "designated",
+      "titles": [
+        "잠실 장미 재건축 현설 4곳, 입찰 마감 2월 19일",
+        "잠실 장미 재건축, 삼성·GS는 왜 안 왔을까?",
+        "잠실 장미 재건축 시공사 선정 일정·규모 총정리"
+      ],
+      "job_id": "2026-12-26-jamsil-jangmi-01",
+      "body_url": "https://mkrealestate4s.github.io/mynews/publish/2026-12-26-jamsil-jangmi.txt"
+    },
     {
       "slug": "2026-12-25-universal-rental",
       "report_no": 170,
       "date": "2026-12-25",
       "keyword": "보편형 공공임대 · 소득 기준 중위 200%(통합공공임대 150%) · 맞벌이 신혼부부(혼인 7년) 월 1,026만원 · 자산 5억1,000만 · 임대료 시세 80~90%(자녀 −5%p) · 기본 8년+자녀 1명당 4년 최장 20년 · 빈 공공임대 5만7,000(수도권 2만1,000) 기준 한시 면제 · 12/22 경제정책방향, 시행령 개정 전이라 신청 아직",
-      "status": "designated",
+      "status": "posted",
       "titles": [
         "보편형 공공임대 월 1,026만원도 입주, 신청은 아직",
         "보편형 공공임대 맞벌이 신혼부부도 된다는데, 지금 넣어도 될까?",

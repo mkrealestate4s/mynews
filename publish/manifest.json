@@ -1,57 +1,57 @@
 {
   "schema": 1,
-  "job_id": "2026-12-25-universal-rental-01",
+  "job_id": "2026-12-26-jamsil-jangmi-01",
   "status": "ready",
   "mode": "draft",
-  "requested_at": "2026-12-25T07:15:00+09:00",
+  "requested_at": "2026-12-26T07:15:00+09:00",
   "post": {
-    "report_no": 170,
-    "slug": "2026-12-25-universal-rental",
-    "title": "보편형 공공임대 월 1,026만원도 입주, 신청은 아직",
+    "report_no": 171,
+    "slug": "2026-12-26-jamsil-jangmi",
+    "title": "잠실 장미 재건축 현설 4곳, 입찰 마감 2월 19일",
     "title_alts": [
-      "보편형 공공임대 맞벌이 신혼부부도 된다는데, 지금 넣어도 될까?",
-      "보편형 공공임대 소득·자산·임대료·거주 기간 총정리"
+      "잠실 장미 재건축, 삼성·GS는 왜 안 왔을까?",
+      "잠실 장미 재건축 시공사 선정 일정·규모 총정리"
     ],
-    "body_url": "https://mkrealestate4s.github.io/mynews/publish/2026-12-25-universal-rental.txt",
+    "body_url": "https://mkrealestate4s.github.io/mynews/publish/2026-12-26-jamsil-jangmi.txt",
     "body_encoding": "utf-8",
     "image_theme": "white",
     "images": [
       {
         "n": 1,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/ur25-01-cover.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/jm26-01-cover.png"
       },
       {
         "n": 2,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/ur25-02-income.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/jm26-02-schedule.png"
       },
       {
         "n": 3,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/ur25-03-couple.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/jm26-03-bidders.png"
       },
       {
         "n": 4,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/ur25-04-rent.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/jm26-04-scale.png"
       },
       {
         "n": 5,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/ur25-05-empty.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/jm26-05-songpa.png"
       },
       {
         "n": 6,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/ur25-06-check.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/jm26-06-check.png"
       }
     ],
     "tags": [
-      "보편형 공공임대",
-      "공공임대 소득기준",
-      "맞벌이 신혼부부",
-      "공공임대 자격",
-      "2027 경제정책방향",
-      "통합공공임대",
-      "빈 공공임대",
-      "신혼부부 임대주택",
-      "LH 임대",
-      "SH 임대"
+      "잠실 장미",
+      "잠실 장미 재건축",
+      "장미아파트 시공사",
+      "송파 재건축",
+      "잠실 재건축",
+      "현대건설",
+      "송파 아파트값",
+      "롯데건설",
+      "포스코이앤씨",
+      "오금현대"
     ]
   }
 }
