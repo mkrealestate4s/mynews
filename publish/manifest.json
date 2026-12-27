@@ -1,57 +1,57 @@
 {
   "schema": 1,
-  "job_id": "2026-12-27-sh-happy-house-01",
+  "job_id": "2026-12-28-newborn-loan-01",
   "status": "ready",
   "mode": "draft",
-  "requested_at": "2026-12-27T07:15:00+09:00",
+  "requested_at": "2026-12-28T07:30:00+09:00",
   "post": {
-    "report_no": 172,
-    "slug": "2026-12-27-sh-happy-house",
-    "title": "SH 행복주택 486가구, 월 24만원부터",
+    "report_no": 173,
+    "slug": "2026-12-28-newborn-loan",
+    "title": "신생아 특례대출, 1월부터 순자산 5억3,900만원",
     "title_alts": [
-      "SH 행복주택 3차, 나도 넣을 수 있을까?",
-      "SH 행복주택 3차 자격·일정·임대료 총정리"
+      "신생아 특례대출, 12월에 넣으면 손해일까?",
+      "신생아 특례대출 2027 순자산·한도·금리 총정리"
     ],
-    "body_url": "https://mkrealestate4s.github.io/mynews/publish/2026-12-27-sh-happy-house.txt",
+    "body_url": "https://mkrealestate4s.github.io/mynews/publish/2026-12-28-newborn-loan.txt",
     "body_encoding": "utf-8",
     "image_theme": "white",
     "images": [
       {
         "n": 1,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/hh27-01-cover.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/nb28-01-cover.png"
       },
       {
         "n": 2,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/hh27-02-rent.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/nb28-02-asset.png"
       },
       {
         "n": 3,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/hh27-03-schedule.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/nb28-03-timing.png"
       },
       {
         "n": 4,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/hh27-04-qualify.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/nb28-04-limit.png"
       },
       {
         "n": 5,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/hh27-05-jeonse.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/nb28-05-same.png"
       },
       {
         "n": 6,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/hh27-06-check.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/nb28-06-check.png"
       }
     ],
     "tags": [
-      "SH 행복주택",
-      "행복주택 3차",
-      "SH 행복주택 자격",
-      "서울 행복주택",
-      "공공임대",
-      "원에디션강남",
-      "마포더클래시",
-      "서울 전세",
-      "청년 임대주택",
-      "신혼부부 임대주택"
+      "신생아 특례대출",
+      "신생아 특례 디딤돌",
+      "신생아 특례 버팀목",
+      "디딤돌대출",
+      "버팀목 전세대출",
+      "순자산 기준",
+      "주택도시기금",
+      "정책대출",
+      "2027 달라지는 제도",
+      "신혼부부 대출"
     ]
   }
 }

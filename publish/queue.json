@@ -1,14 +1,28 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-27T07:15:00+09:00",
+  "updated_at": "2026-12-28T07:30:00+09:00",
   "note": "발행 후보 목록(최신이 위). 프로그램은 status가 designated·pending 인 항목 중 로컬 posted.log에 없는 것만 처리하고, 처리 후 slug를 posted.log에 기록한다. title.txt는 designated 항목의 제목 3줄 사본이다. status 어휘: designated=오늘 발행할 글, pending=아직 발행하지 않은 밀린 글, posted=발행 완료(재발행 금지), dropped=발행하지 않기로 결정한 글(dropped_reason 참고). 당일 manifest(job_id)로 발행한 글은 fetch_queue가 slug로 조회해 걸러내지 못하므로, 다음 날 designated를 내릴 때 pending이 아니라 posted로 내린다.",
   "items": [
+    {
+      "slug": "2026-12-28-newborn-loan",
+      "report_no": 173,
+      "date": "2026-12-28",
+      "keyword": "신생아 특례대출 · 2027-01-01 신규 접수분부터 순자산 상향(주택도시기금 공지 12/15) · 디딤돌 5억1,100만→5억3,900만 · 버팀목 3억4,500만→3억7,400만 · 12/31까지 종전 기준 · 영업점 1/4 · 한도 4억/2억4,000만 · 금리 1.80~4.50%/1.30~4.30%",
+      "status": "designated",
+      "titles": [
+        "신생아 특례대출, 1월부터 순자산 5억3,900만원",
+        "신생아 특례대출, 12월에 넣으면 손해일까?",
+        "신생아 특례대출 2027 순자산·한도·금리 총정리"
+      ],
+      "job_id": "2026-12-28-newborn-loan-01",
+      "body_url": "https://mkrealestate4s.github.io/mynews/publish/2026-12-28-newborn-loan.txt"
+    },
     {
       "slug": "2026-12-27-sh-happy-house",
       "report_no": 172,
       "date": "2026-12-27",
       "keyword": "SH 행복주택 · 2026년 3차 12/23 공고 · 486가구(잔여 공가 121 + 예비 365) · 18개 구 44개 단지 · 접수 2027-01-11~13 · 서류 1/26 · 당첨 5/28 · 입주 7월~ · 29㎡ 6,100만/24만 · 39㎡ 1억2,200만/46만 · 49㎡ 1억3,600만/52만 · 59㎡ 1억7,000만/65만 · 총자산 3억4,500만 · 차 4,542만 · 서울 전세 98주 +9.88%",
-      "status": "designated",
+      "status": "posted",
       "titles": [
         "SH 행복주택 486가구, 월 24만원부터",
         "SH 행복주택 3차, 나도 넣을 수 있을까?",
