@@ -1,14 +1,28 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T07:30:00+09:00",
+  "updated_at": "2026-12-29T07:30:00+09:00",
   "note": "발행 후보 목록(최신이 위). 프로그램은 status가 designated·pending 인 항목 중 로컬 posted.log에 없는 것만 처리하고, 처리 후 slug를 posted.log에 기록한다. title.txt는 designated 항목의 제목 3줄 사본이다. status 어휘: designated=오늘 발행할 글, pending=아직 발행하지 않은 밀린 글, posted=발행 완료(재발행 금지), dropped=발행하지 않기로 결정한 글(dropped_reason 참고). 당일 manifest(job_id)로 발행한 글은 fetch_queue가 slug로 조회해 걸러내지 못하므로, 다음 날 designated를 내릴 때 pending이 아니라 posted로 내린다.",
   "items": [
+    {
+      "slug": "2026-12-29-gtx-a-samsung",
+      "report_no": 174,
+      "date": "2026-12-29",
+      "keyword": "GTX · GTX-A 삼성역 정부합동점검 결과(12/21) · 기둥 80개 전부 보강 · 철근 절반 시공(도면 축척 1/80) · 2027년 5~6월 무정차 전 구간 연결 · 삼성역 정차 2028년 10월보다 늦어질 전망 · 손실보전금 약 1,500억 구상권",
+      "status": "designated",
+      "titles": [
+        "GTX 삼성역, 내년 5월엔 서지 않고 지나갑니다",
+        "GTX-A 전 구간 연결, 삼성역에서는 언제 탈까?",
+        "GTX-A 삼성역 철근 누락 보강·개통 일정 총정리"
+      ],
+      "job_id": "2026-12-29-gtx-a-samsung-01",
+      "body_url": "https://mkrealestate4s.github.io/mynews/publish/2026-12-29-gtx-a-samsung.txt"
+    },
     {
       "slug": "2026-12-28-newborn-loan",
       "report_no": 173,
       "date": "2026-12-28",
       "keyword": "신생아 특례대출 · 2027-01-01 신규 접수분부터 순자산 상향(주택도시기금 공지 12/15) · 디딤돌 5억1,100만→5억3,900만 · 버팀목 3억4,500만→3억7,400만 · 12/31까지 종전 기준 · 영업점 1/4 · 한도 4억/2억4,000만 · 금리 1.80~4.50%/1.30~4.30%",
-      "status": "designated",
+      "status": "posted",
       "titles": [
         "신생아 특례대출, 1월부터 순자산 5억3,900만원",
         "신생아 특례대출, 12월에 넣으면 손해일까?",
