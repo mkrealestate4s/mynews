@@ -100,7 +100,7 @@ cards["02-when"] = top("02") + """
   <h1 class="serif" style="font-size:46px;margin-bottom:4px">GTX-A 전 구간, 이렇게 이어진다</h1>
   <div class="tl">
 """ + tlrows([
-    ("2025.11", "철근 누락 발견", "시공사 자체 점검 · 자진 보고"),
+    ("2025.10", "철근 누락 발견", "시공사 자체 점검 · 11월 서울시에 보고"),
     ("2026.12.21", "기둥 80개 전부 보강", "정부합동점검 결과 발표"),
     ("2027.5~6월", "운정~동탄 한 줄로", "삼성역은 무정차 통과"),
     ("2028.10 이후", "삼성역 정차 개통", "당초 목표보다 늦어질 전망"),
@@ -113,9 +113,10 @@ cards["03-rebar"] = top("03") + """
 <div class="mid">
   <h1 class="serif" style="font-size:46px;margin-bottom:4px">철근이 절반만 들어갔다</h1>
   <div style="font-size:27px;color:var(--mute);margin-bottom:18px">기둥 철근, 설계를 100으로 보면</div>
-""" + hb("보강 강판 (서울시 방안)", "200 이상", 100, hi=True, inside=True) + hb("설계", "100", 50, inside=True) + hb("실제 시공", "50", 25) + """
+""" + hb("설계", "100", 100, inside=True) + hb("실제 시공", "50", 50, hi=True, inside=True) + """
   <div style="font-size:30px;font-weight:700;margin-top:16px;word-break:keep-all">도면 축척 <span class="gtx">80분의 1</span>, 철근 두 개가 점 하나로 그려졌다</div>
-  <div class="note" style="margin-top:10px">※ 정부합동점검(12월 21일) · 서울시 5월 설명자료</div>
+  <div style="font-size:30px;font-weight:700;margin-top:16px;word-break:keep-all">보강은 <span class="gtx">모르타르로 키우고 강판 결합</span>, 80개 전부</div>
+  <div class="note" style="margin-top:10px">※ 정부합동점검(12월 21일) 보도 기준</div>
 </div>""" + foot()
 
 cards["04-now"] = top("04") + """
