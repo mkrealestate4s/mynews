@@ -1,57 +1,57 @@
 {
   "schema": 1,
-  "job_id": "2026-12-30-banpo124-qna-01",
+  "job_id": "2026-12-31-jeonse-loan-d1-01",
   "status": "ready",
   "mode": "draft",
-  "requested_at": "2026-12-30T07:30:00+09:00",
+  "requested_at": "2026-12-31T07:30:00+09:00",
   "post": {
-    "report_no": 175,
-    "slug": "2026-12-30-banpo124-qna",
-    "title": "디에이치 반포124 청약, 59㎡와 84㎡ 어디 넣을까",
+    "report_no": 176,
+    "slug": "2026-12-31-jeonse-loan-d1",
+    "title": "전세대출, 내일부터 비거주 1주택자는 막힙니다",
     "title_alts": [
-      "디에이치 반포124, 가점 낮으면 추첨 280가구 노려볼까?",
-      "디에이치 반포124 청약 일정·자격·계약금 총정리"
+      "전세대출 연장, 한 번도 안 산 집 있으면 막힐까?",
+      "전세대출 1월 1일 시행 규제 대상·예외·보증비율 총정리"
     ],
-    "body_url": "https://mkrealestate4s.github.io/mynews/publish/2026-12-30-banpo124-qna.txt",
+    "body_url": "https://mkrealestate4s.github.io/mynews/publish/2026-12-31-jeonse-loan-d1.txt",
     "body_encoding": "utf-8",
     "image_theme": "white",
     "images": [
       {
         "n": 1,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/bq30-01-cover.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/jd31-01-cover.png"
       },
       {
         "n": 2,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/bq30-02-when.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/jd31-02-who.png"
       },
       {
         "n": 3,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/bq30-03-size.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/jd31-03-when.png"
       },
       {
         "n": 4,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/bq30-04-draw.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/jd31-04-ratio.png"
       },
       {
         "n": 5,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/bq30-05-cash.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/jd31-05-calc.png"
       },
       {
         "n": 6,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/bq30-06-check.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/jd31-06-check.png"
       }
     ],
     "tags": [
-      "디에이치 반포124",
-      "반포124 청약",
-      "디에이치 반포124 분양가",
-      "반포 로또 청약",
-      "청약 추첨제",
-      "청약 가점",
-      "반포 재건축",
-      "서초 청약",
-      "래미안 원베일리",
-      "1월 청약 일정"
+      "전세대출",
+      "비거주 1주택자 전세대출",
+      "1주택자 전세대출",
+      "전세대출 만기 연장",
+      "전세대출 보증비율",
+      "전세대출 규제",
+      "갭투자",
+      "8·13 대책",
+      "버팀목",
+      "2027 달라지는 제도"
     ]
   }
 }

@@ -1,14 +1,28 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T07:30:00+09:00",
+  "updated_at": "2026-12-31T07:30:00+09:00",
   "note": "발행 후보 목록(최신이 위). 프로그램은 status가 designated·pending 인 항목 중 로컬 posted.log에 없는 것만 처리하고, 처리 후 slug를 posted.log에 기록한다. title.txt는 designated 항목의 제목 3줄 사본이다. status 어휘: designated=오늘 발행할 글, pending=아직 발행하지 않은 밀린 글, posted=발행 완료(재발행 금지), dropped=발행하지 않기로 결정한 글(dropped_reason 참고). 당일 manifest(job_id)로 발행한 글은 fetch_queue가 slug로 조회해 걸러내지 못하므로, 다음 날 designated를 내릴 때 pending이 아니라 posted로 내린다.",
   "items": [
+    {
+      "slug": "2026-12-31-jeonse-loan-d1",
+      "report_no": 176,
+      "date": "2026-12-31",
+      "keyword": "전세대출 · 비거주 1주택자 제한 1/1 시행 D-1 · 세 조건(수도권·규제 아파트 1채·임대 중·부부 실거주 이력 없음) · 영향 약 6만건 9조3천억 · 보증비율 수도권 80→70 지방 90→80 · 4억 예시 은행 몫 +4천만",
+      "status": "designated",
+      "titles": [
+        "전세대출, 내일부터 비거주 1주택자는 막힙니다",
+        "전세대출 연장, 한 번도 안 산 집 있으면 막힐까?",
+        "전세대출 1월 1일 시행 규제 대상·예외·보증비율 총정리"
+      ],
+      "job_id": "2026-12-31-jeonse-loan-d1-01",
+      "body_url": "https://mkrealestate4s.github.io/mynews/publish/2026-12-31-jeonse-loan-d1.txt"
+    },
     {
       "slug": "2026-12-30-banpo124-qna",
       "report_no": 175,
       "date": "2026-12-30",
       "keyword": "디에이치 반포124 · 청약 Q&A · 특공 1/4 · 1순위 서울 1/5 · 기타 1/6 · 발표 1/13 · 일반분양 1,801(특공 930·일반 871) · 84㎡ 1,358 · 59㎡ 279 · 추첨 280 · 84㎡ 31억6,040만~34억7,710만 · 계약금 20%",
-      "status": "designated",
+      "status": "posted",
       "titles": [
         "디에이치 반포124 청약, 59㎡와 84㎡ 어디 넣을까",
         "디에이치 반포124, 가점 낮으면 추첨 280가구 노려볼까?",
