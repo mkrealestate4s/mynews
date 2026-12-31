@@ -1,57 +1,57 @@
 {
   "schema": 1,
-  "job_id": "2026-12-31-jeonse-loan-d1-01",
+  "job_id": "2027-01-01-jongbu-14-01",
   "status": "ready",
   "mode": "draft",
-  "requested_at": "2026-12-31T07:30:00+09:00",
+  "requested_at": "2027-01-01T07:30:00+09:00",
   "post": {
-    "report_no": 176,
-    "slug": "2026-12-31-jeonse-loan-d1",
-    "title": "전세대출, 내일부터 비거주 1주택자는 막힙니다",
+    "report_no": 177,
+    "slug": "2027-01-01-jongbu-14",
+    "title": "종부세 14억 공제, 안 사는 집은 12억 그대로",
     "title_alts": [
-      "전세대출 연장, 한 번도 안 산 집 있으면 막힐까?",
-      "전세대출 1월 1일 시행 규제 대상·예외·보증비율 총정리"
+      "종부세 14억, 집 한 채면 누구나 받을까?",
+      "종부세 2027 실거주 공제·비율·일정 총정리"
     ],
-    "body_url": "https://mkrealestate4s.github.io/mynews/publish/2026-12-31-jeonse-loan-d1.txt",
+    "body_url": "https://mkrealestate4s.github.io/mynews/publish/2027-01-01-jongbu-14.txt",
     "body_encoding": "utf-8",
     "image_theme": "white",
     "images": [
       {
         "n": 1,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/jd31-01-cover.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/jb01-01-cover.png"
       },
       {
         "n": 2,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/jd31-02-who.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/jb01-02-who.png"
       },
       {
         "n": 3,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/jd31-03-when.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/jb01-03-calc.png"
       },
       {
         "n": 4,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/jd31-04-ratio.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/jb01-04-ratio.png"
       },
       {
         "n": 5,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/jd31-05-calc.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/jb01-05-when.png"
       },
       {
         "n": 6,
-        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/jd31-06-check.png"
+        "url": "https://mkrealestate4s.github.io/mynews/images/cards/white/jb01-06-check.png"
       }
     ],
     "tags": [
-      "전세대출",
-      "비거주 1주택자 전세대출",
-      "1주택자 전세대출",
-      "전세대출 만기 연장",
-      "전세대출 보증비율",
-      "전세대출 규제",
-      "갭투자",
-      "8·13 대책",
-      "버팀목",
-      "2027 달라지는 제도"
+      "종부세",
+      "종합부동산세",
+      "종부세 14억",
+      "1주택자 종부세",
+      "비거주 1주택자 종부세",
+      "종부세 기본공제",
+      "공정시장가액비율",
+      "종부세 실거주",
+      "2027 달라지는 제도",
+      "새해 부동산 제도"
     ]
   }
 }
