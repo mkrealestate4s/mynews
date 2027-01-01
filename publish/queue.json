@@ -1,14 +1,28 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-01T07:30:00+09:00",
+  "updated_at": "2027-01-02T07:30:00+09:00",
   "note": "발행 후보 목록(최신이 위). 프로그램은 status가 designated·pending 인 항목 중 로컬 posted.log에 없는 것만 처리하고, 처리 후 slug를 posted.log에 기록한다. title.txt는 designated 항목의 제목 3줄 사본이다. status 어휘: designated=오늘 발행할 글, pending=아직 발행하지 않은 밀린 글, posted=발행 완료(재발행 금지), dropped=발행하지 않기로 결정한 글(dropped_reason 참고). 당일 manifest(job_id)로 발행한 글은 fetch_queue가 slug로 조회해 걸러내지 못하므로, 다음 날 designated를 내릴 때 pending이 아니라 posted로 내린다.",
   "items": [
+    {
+      "slug": "2027-01-02-mirinae-d2",
+      "report_no": 178,
+      "date": "2027-01-02",
+      "keyword": "미리내집 · 9차 823가구 접수 1/4~6(D-2) · 신규 387 + 재공급 436 · 마곡엠밸리16 59㎡ 4억8,360만 · 분할납부 70% 3억3,852만 · 발표 5/31",
+      "status": "designated",
+      "titles": [
+        "미리내집 823가구, 월요일부터 접수합니다",
+        "미리내집 9차, 우리 부부도 넣을 수 있을까?",
+        "미리내집 자격·보증금·일정 총정리"
+      ],
+      "job_id": "2027-01-02-mirinae-d2-01",
+      "body_url": "https://mkrealestate4s.github.io/mynews/publish/2027-01-02-mirinae-d2.txt"
+    },
     {
       "slug": "2027-01-01-jongbu-14",
       "report_no": 177,
       "date": "2027-01-01",
       "keyword": "종부세 · 실거주 1주택 기본공제 12억→14억 1/1 시행 · 비거주 12억 유지(원안 9억 철회) · 비거주 예외 3→4년 · 공정시장가액비율 하한 60→70% · 공시가 16억 과세표준 2.4억/실거주 1.4억/비거주 2.8억",
-      "status": "designated",
+      "status": "posted",
       "titles": [
         "종부세 14억 공제, 안 사는 집은 12억 그대로",
         "종부세 14억, 집 한 채면 누구나 받을까?",
